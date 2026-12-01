@@ -67,7 +67,7 @@ deals = {
     }
   },
   'holiday-giveback': {
-    'deal-modal-title': 'Get 15% off qualifying repairs and maintenance of $100 or more, up to $100 off. Book in advance!',
+    'deal-modal-title': 'Get 15% off qualifying repairs and maintenance of $100 or more, up to $100 off.',
     'deal-modal-body': `
       <p>🎄 A holiday thank-you is coming from JVK Auto Service and Sales!</p>
       <p>
