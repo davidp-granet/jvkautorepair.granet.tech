@@ -136,33 +136,30 @@
     </div>
     <div class="link-hub-grid">
 
+      <style>
+        .deal-card img {
+          width: 100%;
+        }
+
+        .deal-data {
+          padding: 0.01em 16px;
+        }
+
+        .deal-data b {
+          display: block;
+          padding-top: 0.5rem;
+        }
+
+        #deal-modal-body a {
+          color: var(--red);
+        }
+      </style>
+
       <!--
       <div expires="2026/11/30" class="deal-card move-up-on-hover" data-seasonal-open onclick="currentDeal=deals['10-percent-off-labor-deal']">
-        <img src="assets/specials/2026/fall/10-percent-off-labor-deal-q75.webp" alt="Save 10% on labor up to $50" style="width:100%;">
-        <div class="deal-data" style="padding: 0.01em 16px;">
-          <b style="display: block; padding-top: 0.5rem;">Thanksgiving Special</b>
-          <p>
-            Offer ends November 30th 2026<br>
-            Click for more details
-          </p>
-        </div>
-      </div>
-
-      <div expires="2026/11/30" class="deal-card move-up-on-hover" data-seasonal-open onclick="currentDeal=deals['free-safety-check']">
-        <img src="assets/specials/2026/fall/2026-11-02-free-safety-check-q75-cropped.webp" alt="Free Safety Check" style="width:100%;">
-        <div class="deal-data" style="padding: 0.01em 16px;">
-          <b style="display: block; padding-top: 0.5rem;">Free safety check</b>
-          <p>
-            Offer ends November 30th 2026<br>
-            Click for more details
-          </p>
-        </div>
-      </div>
-
-      <div expires="2026/11/30" class="deal-card move-up-on-hover" data-seasonal-open onclick="currentDeal=deals['10-off-oil-change']">
-        <img src="assets/specials/2026/fall/2026-11-02-oil-change-q75.webp" alt="$10 off a regular oil change" style="width:100%;">
-        <div class="deal-data" style="padding: 0.01em 16px;">
-          <b style="display: block; padding-top: 0.5rem;">$10 off a regular oil change</b>
+        <img src="assets/specials/2026/fall/10-percent-off-labor-deal-q75.webp" alt="Save 10% on labor up to $50">
+        <div class="deal-data">
+          <b>Thanksgiving Special</b>
           <p>
             Offer ends November 30th 2026<br>
             Click for more details
@@ -171,9 +168,9 @@
       </div>
 
       <div expires="2026/11/30" class="deal-card move-up-on-hover" data-seasonal-open onclick="currentDeal=deals['20-off-syn-oil-change']">
-        <img src="assets/specials/2026/fall/syn-oil-change-q75.webp" alt="$20 off a full synthetic oil change" style="width:100%;">
-        <div class="deal-data" style="padding: 0.01em 16px;">
-          <b style="display: block; padding-top: 0.5rem;">$20 off full synthetic oil change</b>
+        <img src="assets/specials/2026/fall/syn-oil-change-q75.webp" alt="$20 off a full synthetic oil change">
+        <div class="deal-data">
+          <b>$20 off full synthetic oil change</b>
           <p>
             Offer ends November 30th 2026<br>
             Click for more details
@@ -182,10 +179,32 @@
       </div>
       -->
 
+      <div expires="2026/12/07" class="deal-card move-up-on-hover" data-seasonal-open onclick="currentDeal=deals['10-off-oil-change']">
+        <img src="assets/specials/2026/winter/929075631_122194543022625711_2741174601700098153_n-q75.webp" alt="$10 off conventional oil change">
+        <div class="deal-data">
+          <b>$10 off conventional oil change</b>
+          <p>
+            Offer ends December 7th 2026<br>
+            Click for more details
+          </p>
+        </div>
+      </div>
+
+      <div expires="2026/12/31" class="deal-card move-up-on-hover" data-seasonal-open onclick="currentDeal=deals['free-safety-check']">
+        <img src="assets/specials/2026/winter/free-safety-check-christmas-q75-cropped.webp" alt="Free Safety Check">
+        <div class="deal-data">
+          <b>Free safety check</b>
+          <p>
+            Offer ends December 31st 2026<br>
+            Click for more details
+          </p>
+        </div>
+      </div>
+
       <div expires="2026/12/31" class="deal-card move-up-on-hover" data-seasonal-open onclick="currentDeal=deals['holiday-giveback']">
-        <img src="assets/specials/2026/fall/holiday_giveback_q75.webp" alt="Holiday Giveback" style="width:100%;">
-        <div class="deal-data" style="padding: 0.01em 16px;">
-          <b style="display: block; padding-top: 0.5rem;">Holiday Giveback</b>
+        <img src="assets/specials/2026/fall/holiday_giveback_q75.webp" alt="Holiday Giveback">
+        <div class="deal-data">
+          <b>Holiday Giveback</b>
           <p>
             Valid Nov 27th - Dec 31st 2026<br>
             Click for more details
@@ -194,9 +213,9 @@
       </div>
 
       <div expires="2027/01/31" class="deal-card move-up-on-hover" data-seasonal-open onclick="currentDeal=deals['diehard-battery']">
-        <img src="assets/specials/2026/fall/2026-11-01-q75.webp" alt="Get up to $25 back with the purchase and installation of a qualifying DieHard battery!" style="width:100%">
-        <div class="deal-data" style="padding: 0.01em 16px;">
-          <b style="display: block; padding-top: 0.5rem;">DieHard battery deal</b>
+        <img src="assets/specials/2026/fall/2026-11-01-q75.webp" alt="Get up to $25 back with the purchase and installation of a qualifying DieHard battery!">
+        <div class="deal-data">
+          <b>DieHard battery deal</b>
           <p>
             Offer ends January 31st 2027<br>
             Click for more details
@@ -237,6 +256,72 @@
 
     <noscript>Please enable JavaScript to see our current deals.</noscript>
 
+    <style>
+      .jvk-deal-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: fit-content;
+        white-space: nowrap;
+        margin-left: 50%;
+        transform: translateX(-50%);
+
+        margin-top: 2rem;
+        min-height: 52px;
+        padding: 0 20px;
+
+        border: 0;
+        border-radius: 999px;
+        background: #0866ff;
+        color: #ffffff;
+
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 1;
+        text-decoration: none;
+
+        box-shadow:
+          0 8px 24px rgba(0, 0, 0, 0.22),
+          0 2px 6px rgba(0, 0, 0, 0.16);
+
+        transition:
+          transform 160ms ease,
+          box-shadow 160ms ease,
+          background-color 160ms ease;
+      }
+
+      .jvk-deal-button:hover {
+        background: #075ce5;
+        color: #ffffff;
+        transform: translateX(-50%) translateY(-2px);
+        box-shadow:
+          0 12px 28px rgba(0, 0, 0, 0.26),
+          0 3px 8px rgba(0, 0, 0, 0.18);
+      }
+
+      .jvk-deal-button:active {
+        transform: translateX(-50%) translateY(0);
+      }
+
+      .jvk-deal-button:focus-visible {
+        outline: 3px solid #ffffff;
+        outline-offset: 3px;
+        box-shadow:
+          0 0 0 6px #0866ff,
+          0 8px 24px rgba(0, 0, 0, 0.22);
+      }
+    </style>
+
+    <a
+      class="jvk-deal-button"
+      href="https://www.facebook.com/people/JVK-Auto-Service-Sales/61568771353611/"
+      target="_blank"
+      rel="noopener"
+      aria-label="Follow us on Facebook for more deals"
+    >
+      Follow us on Facebook for more deals
+    </a>
   </div>
 </section>
 
@@ -795,7 +880,7 @@
   </section>
 </div>
 
-<script defer src="assets/js/deals.js?v=2026_12_01"></script>
+<script defer src="assets/js/deals.js?v=2026_12_01_a"></script>
 <script defer src="/scripts.js"></script>
 
 <style expires="1900/01/01">
