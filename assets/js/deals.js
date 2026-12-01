@@ -67,12 +67,11 @@ deals = {
     }
   },
   'holiday-giveback': {
-    'deal-modal-title': 'Starting November 27, get 15% off qualifying repairs and maintenance of $100 or more, up to $100 off. Book in advance!',
+    'deal-modal-title': 'Get 15% off qualifying repairs and maintenance of $100 or more, up to $100 off. Book in advance!',
     'deal-modal-body': `
-      <p>UPDATE: The Holiday Giveback is extended through December 31, 2026.</p>
       <p>🎄 A holiday thank-you is coming from JVK Auto Service and Sales!</p>
       <p>
-        Starting November 27, get 15% off qualifying repairs and maintenance of $100 or more, up to $100 off.
+        Get 15% off qualifying repairs and maintenance of $100 or more, up to $100 off.
         You can also book a free Holiday Road Trip Check by appointment, with no purchase required.
         Book ahead for November 27 through December 31, 2026.
       </p>
