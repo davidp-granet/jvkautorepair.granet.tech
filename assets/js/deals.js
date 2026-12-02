@@ -33,7 +33,7 @@ deals = {
         Schedule your appointment with our team.
       </p>
     `,
-    'deal-modal-image-src': 'assets/specials/2026/winter/free-safety-check-christmas-q75-cropped.webp',
+    'deal-modal-image-src': 'assets/specials/2026/winter/free-safety-check-christmas-q75.webp',
     'deal-modal-image-alt': 'Schedule a free safety check at JVK Auto Service & Sales.',
   },
   '20-off-syn-oil-change': {
