@@ -2,24 +2,28 @@
 currentDeal = null;
 
 deals = {
-  '10-percent-off-labor-deal': {
-    'deal-modal-title': 'Save 10% on labor, up to $50',
+  'christmas-battery-special': {
+    'deal-modal-title': 'Save $25 on service of $200 or more. Plus a FREE battery test.',
     'deal-modal-body': `
-      <p>🦃 Thank you for trusting us with your ride.</p>
-      <p>As Thanksgiving arrives, we are grateful for our customers and the opportunity to serve you.</p>
+      <p>🎄 Put vehicle service on your holiday checklist.</p>
+      <p>Take care of the work your vehicle needs and ask about this week’s battery test.</p>
       <p>
-        Save 10% on labor, up to $50.<br>
-        Plus a FREE safety check.
+        Save $25 on service of $200 or more.<br>
+        Plus a FREE battery test.
       </p>
-      <p>Offer valid: NOV 22-30, 2026.</p>
+      <p>Offer valid: DEC 8-14, 2026.</p>
       <p>📞 Call <a href="tel:+16034212678">(603) 421-2678</a> to book with JVK Auto Service & Sales.</p>
       <p>
         MUST MENTION THIS AD TO RECEIVE DISCOUNT.<br>
-        One discount per vehicle. Cannot be combined. Visual checks only; diagnostic testing extra.
+        One discount per vehicle. Cannot be combined.<br>
+        Visual checks only; diagnostic testing extra.
       </p>
     `,
-    'deal-modal-image-src': 'assets/specials/2026/fall/10-percent-off-labor-deal-q75.webp',
-    'deal-modal-image-alt': 'Save 10% on labor, up to $50',
+    'deal-modal-image-src': 'assets/specials/2026/winter/christmas-special-q75.webp',
+    'deal-modal-image-alt': 'Save $25 on service of $200 or more. Plus a FREE battery test.',
+    'bookFunc': () => {
+      document.getElementById('Battery_service').checked = true;
+    }
   },
   'free-safety-check': {
     'deal-modal-title': 'Free safety check',
