@@ -2026,6 +2026,10 @@ body.modal-open {
   .seasonal-modal {
     padding: 0;
   }
+
+  #deal-modal-book-btn {
+    width: 100%;
+  }
 }
 
 /* Custom scrollbar */
