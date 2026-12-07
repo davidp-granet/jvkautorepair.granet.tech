@@ -136,6 +136,13 @@ topLinks.forEach(elem => {
 
 // Expiration Logic
 
+/**
+ * Searches for elements that have the `expires` attribute, checks the date of expiration, and removes the element if it's expired.
+ * The attribute should look like this `<div expires="2027/01/31"></div>` and can be put on any element.
+ * The date should be in the format year/month/day
+ * '23:59:59' is appended to the date because we don't want the deal to be hidden on the last day that it's valid.
+ * This function is run once when the page first loads.
+ */
 function removeExpiredElements() {
   const now = new Date();
   document.querySelectorAll('[expires]').forEach(el => {

@@ -885,6 +885,15 @@
 <script defer src="assets/js/deals.js?v=2026_12_02"></script>
 <script defer src="/scripts.js"></script>
 
+<!--
+  Deals are hidden by default until the style tag below is deleted.
+  Once deleted, any deals that aren't expired are shown.
+  It is important that this element is close to the bottom of the page,
+  and that no expired elements come after it.
+  It should be the last element in the file with an `expires` attribute.
+  The expiration date guarantees it will be deleted, and putting it at the bottom
+  should mean that it will be the last expired element to be deleted.
+-->
 <style expires="1900/01/01">
   [expires] {
     display: none;
