@@ -1,6 +1,19 @@
 // Deal that is currently being shown in the opened modal
 currentDeal = null;
 
+/*
+Reusable elements
+<p><a href="#contact" onclick="closeSeasonalModal()">Contact</a> JVK Auto Service and Sales to book.</p>
+<p>📞 Call <a href="tel:+16034212678">(603) 421-2678</a> to book with JVK Auto Service & Sales.</p>
+<p>📍 We're at <a href="https://maps.app.goo.gl/dwxkVYmWBmCTRs2DA" target="_blank" rel="noopener">6 Folsom Rd in Derry, NH.</a></p>
+*/
+
+const dealElements = {
+  phone: '<a href="tel:+16034212678">(603) 421-2678</a>',
+  address: '<a href="https://maps.app.goo.gl/dwxkVYmWBmCTRs2DA" target="_blank" rel="noopener">6 Folsom Rd in Derry, NH.</a>',
+  contact: '<a href="#contact" onclick="closeSeasonalModal()">Contact</a>'
+}
+
 deals = {
   'christmas-battery-special': {
     'deal-modal-title': 'Save $25 on service of $200 or more. Plus a FREE battery test.',
@@ -12,7 +25,7 @@ deals = {
         Plus a FREE battery test.
       </p>
       <p>Offer valid: DEC 8-14, 2026.</p>
-      <p>📞 Call <a href="tel:+16034212678">(603) 421-2678</a> to book with JVK Auto Service & Sales.</p>
+      <p>📞 Call ${dealElements.phone} to book with JVK Auto Service & Sales.</p>
       <p>
         MUST MENTION THIS AD TO RECEIVE DISCOUNT.<br>
         One discount per vehicle. Cannot be combined.<br>
@@ -69,7 +82,7 @@ deals = {
 
         <p>Offer valid: DEC 1-7, 2026.</p>
 
-        <p>📞 Call <a href="tel:+16034212678">(603) 421-2678</a> to book with JVK Auto Service & Sales.</p>
+        <p>📞 Call ${dealElements.phone} to book with JVK Auto Service & Sales.</p>
 
         <p>MUST MENTION THIS AD TO RECEIVE DISCOUNT.<br>
         One discount per vehicle. Cannot be combined. Visual checks only; diagnostic testing extra.</p>
@@ -82,19 +95,16 @@ deals = {
     }
   },
   'holiday-giveback': {
-    'deal-modal-title': 'Get 15% off qualifying repairs and maintenance of $100 or more, up to $100 off.',
+    'deal-modal-title': 'Get 15% off qualifying repairs and maintenance of $100 or more, up to $200 off.',
     'deal-modal-body': `
-      <p>🎄 A holiday thank-you is coming from JVK Auto Service and Sales!</p>
-      <p>
-        Get 15% off qualifying repairs and maintenance of $100 or more, up to $100 off.
-        You can also book a free Holiday Road Trip Check by appointment, with no purchase required.
-        Book ahead for November 27 through December 31, 2026.
-      </p>
-      <p>📍 We're at <a href="https://maps.app.goo.gl/dwxkVYmWBmCTRs2DA" target="_blank" rel="noopener">6 Folsom Rd in Derry, NH.</a></p>
+      <p>🚗 Heading out to see family for the holidays? Let’s check the car before you pack it.</p>
+      <p>Our free Holiday Road Trip Check covers your battery, tires, lights, and wipers, plus a washer fluid top-off. It’s by appointment, and there’s no purchase required.</p>
+      <p>If you’re also due for service, get 15% off qualifying repairs and maintenance of $100 or more, up to $200 off, through December 31.</p>
+      <p>${dealElements.contact} JVK Auto Service and Sales to book. 📍 ${dealElements.address}</p>
       <p>Minimum spend before taxes and fees. One discount per customer. Cannot be combined with other offers.</p>
     `,
-    'deal-modal-image-src': 'assets/specials/2026/fall/holiday_giveback_q75.webp',
-    'deal-modal-image-alt': 'The Holiday Giveback is extended through December 31, 2026.'
+    'deal-modal-image-src': 'assets/specials/2026/winter/holiday-giveback-q75.webp',
+    'deal-modal-image-alt': 'Get 15% off qualifying repairs and maintenance of $100 or more, up to $200 off.'
   },
   'diehard-battery': {
     'deal-modal-title': 'Get up to $25 back with the purchase and installation of a qualifying DieHard battery!',
