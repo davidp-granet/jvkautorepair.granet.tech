@@ -135,21 +135,6 @@
     </div>
     <div class="link-hub-grid">
 
-      <style>
-        .deal-card img {
-          width: 100%;
-        }
-
-        .deal-data {
-          padding: 0.01em 16px;
-        }
-
-        .deal-data b {
-          display: block;
-          padding-top: 0.5rem;
-        }
-      </style>
-
       <!--
 
       <div expires="2026/11/30" class="deal-card move-up-on-hover" deal-modal-open onclick="currentDeal=deals['20-off-syn-oil-change']">
@@ -223,63 +208,6 @@
     </div>
 
     <noscript>Please enable JavaScript to see our current deals.</noscript>
-
-    <style>
-      .jvk-deal-button {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        width: fit-content;
-        white-space: nowrap;
-        margin-left: 50%;
-        transform: translateX(-50%);
-
-        margin-top: 2rem;
-        min-height: 52px;
-        padding: 0 20px;
-
-        border: 0;
-        border-radius: 999px;
-        background: #0866ff;
-        color: #ffffff;
-
-        font-family: Arial, Helvetica, sans-serif;
-        font-size: 16px;
-        font-weight: 700;
-        line-height: 1;
-        text-decoration: none;
-
-        box-shadow:
-          0 8px 24px rgba(0, 0, 0, 0.22),
-          0 2px 6px rgba(0, 0, 0, 0.16);
-
-        transition:
-          transform 160ms ease,
-          box-shadow 160ms ease,
-          background-color 160ms ease;
-      }
-
-      .jvk-deal-button:hover {
-        background: #075ce5;
-        color: #ffffff;
-        transform: translateX(-50%) translateY(-2px);
-        box-shadow:
-          0 12px 28px rgba(0, 0, 0, 0.26),
-          0 3px 8px rgba(0, 0, 0, 0.18);
-      }
-
-      .jvk-deal-button:active {
-        transform: translateX(-50%) translateY(0);
-      }
-
-      .jvk-deal-button:focus-visible {
-        outline: 3px solid #ffffff;
-        outline-offset: 3px;
-        box-shadow:
-          0 0 0 6px #0866ff,
-          0 8px 24px rgba(0, 0, 0, 0.22);
-      }
-    </style>
 
     <a
       class="jvk-deal-button"
@@ -440,24 +368,24 @@
     <div class="contact-container">
       <form class="contact-form" id="contact-form">
 
-        <div class="contact-buttons" style="display: flex; gap: 10px; flex-wrap: wrap;">
+        <div class="contact-buttons">
           <a class="btn btn-small btn-ghost" href="tel:+16034212678">📞 Call</a>
           <a class="btn btn-small btn-ghost" href="mailto:jvkautoservice@gmail.com">✉️ Email</a>
           <a class="btn btn-small btn-ghost" href="https://maps.app.goo.gl/dwxkVYmWBmCTRs2DA" target="_blank" rel="noopener">📍 Maps</a>
         </div>
 
         <details>
-        <summary style="width: fit-content; cursor: pointer;">Business Hours</summary>
-        <div style="display: grid; grid-template-columns: 100px 100px; row-gap: .45rem; margin-top: .45rem;">
-          <span>Monday</span><span>8am-5pm</span>
-          <span>Tuesday</span><span>8am-6pm</span>
-          <span>Wednesday</span><span>8am-5pm</span>
-          <span>Thursday</span><span>8am-6pm</span>
-          <span>Friday</span><span>8am-5pm</span>
-          <span>Saturday</span><span>8am-12pm</span>
-          <span>Sunday</span><span>Closed</span>
-        </div>
-      </details>
+          <summary class="business-hours-summary">Business Hours</summary>
+          <div class="business-hours">
+            <span>Monday</span><span>8am-5pm</span>
+            <span>Tuesday</span><span>8am-6pm</span>
+            <span>Wednesday</span><span>8am-5pm</span>
+            <span>Thursday</span><span>8am-6pm</span>
+            <span>Friday</span><span>8am-5pm</span>
+            <span>Saturday</span><span>8am-12pm</span>
+            <span>Sunday</span><span>Closed</span>
+          </div>
+        </details>
 
         <div class="form-row">
           <label class="text-label">Name:<input type="text" name="name" autocomplete="name" required></label>
@@ -500,7 +428,7 @@
           </div>
         </div>
 
-        <label class="text-label">Preferred drop off time:<input id="dropOffTime" name="dropOffTime" type="datetime-local" style="background-color: white;"></label>
+        <label class="text-label">Preferred drop off time:<input id="dropOffTime" name="dropOffTime" type="datetime-local"></label>
         <script>
           (() => {
             // Set the minimum drop off date to the current date
@@ -510,7 +438,7 @@
         </script>
 
         <label class="text-label" for="dropOffCar">Will you be dropping off your vehicle?</label>
-        <select id="dropOffCar" class="input-field" name="dropOffCar" style="font: inherit; background-color: white;">
+        <select id="dropOffCar" class="input-field" name="dropOffCar">
           <option value=""></option>
           <option value="I will wait with my vehicle">I will wait with my vehicle</option>
           <option value="I will drop off my vehicle">I will drop off my vehicle</option>
@@ -531,7 +459,10 @@
           <input name="subject" type="text">
         </label>
 
-        <label class="text-label">Message:<textarea name="message" rows="7" required style="resize: vertical;"></textarea></label>
+        <label class="text-label">
+          Message:
+          <textarea id="contact-message-box" name="message" rows="7" required></textarea>
+        </label>
 
         <input type="hidden" name="challenge_response" value="">
 
@@ -723,7 +654,7 @@
     </div>
     <div class="footer-hours">
       <h3>Business Hours</h3>
-      <div style="display: grid; grid-template-columns: 100px 100px; row-gap: .45rem; margin-top: .45rem;">
+      <div class="business-hours">
         <span>Monday</span><span>8am-5pm</span>
         <span>Tuesday</span><span>8am-6pm</span>
         <span>Wednesday</span><span>8am-5pm</span>

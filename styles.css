@@ -1,6 +1,6 @@
 :root {
   --bg: #f7f8fb;
-  --bg-2: #ffffff;
+  --bg-2: #fff;
   --red: #b80f1f;
   --red-2: #e11d2f;
   --gold: #f7c45f;
@@ -292,6 +292,12 @@ h1 {
   vertical-align: middle;
 }
 
+.contact-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
 .form-col {
   display: flex;
   flex-direction: column;
@@ -323,6 +329,19 @@ h1 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16px;
+}
+
+#dropOffTime {
+  background-color: #fff;
+}
+
+#dropOffCar {
+  font: inherit;
+  background-color: #fff;
+}
+
+#contact-message-box {
+  resize: vertical;
 }
 
 .contact-form button[type="submit"] {
@@ -461,6 +480,71 @@ h1 {
   aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: top;
+  width: 100%;
+}
+
+.deal-data {
+  padding: 0.01em 16px;
+}
+
+.deal-data b {
+  display: block;
+  padding-top: 0.5rem;
+}
+
+.jvk-deal-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  white-space: nowrap;
+  margin-left: 50%;
+  transform: translateX(-50%);
+
+  margin-top: 2rem;
+  min-height: 52px;
+  padding: 0 20px;
+
+  border: 0;
+  border-radius: 999px;
+  background: #0866ff;
+  color: #fff;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+
+  box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.22),
+    0 2px 6px rgba(0, 0, 0, 0.16);
+
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease,
+    background-color 160ms ease;
+}
+
+.jvk-deal-button:hover {
+  background: #075ce5;
+  color: #fff;
+  transform: translateX(-50%) translateY(-2px);
+  box-shadow:
+    0 12px 28px rgba(0, 0, 0, 0.26),
+    0 3px 8px rgba(0, 0, 0, 0.18);
+}
+
+.jvk-deal-button:active {
+  transform: translateX(-50%) translateY(0);
+}
+
+.jvk-deal-button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+  box-shadow:
+    0 0 0 6px #0866ff,
+    0 8px 24px rgba(0, 0, 0, 0.22);
 }
 
 .services-list-grid {
@@ -492,8 +576,8 @@ h1 {
 }
 
 .site-header {
-  background-color: white;
-  background-image: url('/assets/img/dave-sherrill-48elRjHbXRY-unsplash-q75.webp');
+  background-color: #fff;
+  background-image: url('assets/img/dave-sherrill-48elRjHbXRY-unsplash-q75.webp');
   background-repeat: no-repeat;
   background-size: cover;
   background-position-y: center;
@@ -529,7 +613,7 @@ h1 {
 }
 
 .link-hub-section {
-  background: linear-gradient(180deg, #ffffff 0%, #f4f6fb 100%);
+  background: linear-gradient(180deg, #fff 0%, #f4f6fb 100%);
 }
 
 .link-hub-head p,
@@ -549,7 +633,7 @@ h1 {
 }
 
 .site-footer {
-  background: #ffffff;
+  background: #fff;
   color: var(--text-color);
   border-top: 1px solid #e1e5ee;
 }
@@ -568,8 +652,20 @@ h1 {
   border-top: 1px solid #e1e5ee;
 }
 
+.business-hours-summary {
+  width: fit-content;
+  cursor: pointer;
+}
+
+.business-hours {
+  display: grid;
+  grid-template-columns: 100px 100px;
+  row-gap: .45rem;
+  margin-top: .45rem;
+}
+
 .reviews-section {
-  background: #ffffff;
+  background: #fff;
 }
 
 .reviews-section .section-head {
@@ -661,7 +757,7 @@ h1 {
 
 .faq-section details {
   font-size: 20px;
-  background-color: white;
+  background-color: #fff;
   padding: var(--faq-padding);
   border-radius: var(--faq-border-radius);
 }
@@ -692,7 +788,7 @@ h1 {
 .nav-contact-button {
   appearance: none;
   border: 0;
-  background: white;
+  background: #fff;
   color: black;
   font-weight: 850;
   cursor: pointer;
@@ -703,7 +799,7 @@ h1 {
 
 .nav-contact-button:hover,
 .nav-contact-button:focus-visible {
-  background: white;
+  background: #fff;
   color: black;
   transform: translateY(-2px);
 }
@@ -773,7 +869,7 @@ body.modal-open {
 /* 2026-06 polish: fix light-theme ghost buttons and contact page copy/layout */
 .btn-ghost {
   color: var(--text-color) !important;
-  background: #ffffff;
+  background: #fff;
   border: 1px solid #cfd6e3;
   box-shadow: 0 10px 26px rgba(16, 24, 40, .08);
   border-color: rgba(255, 255, 255, .6);
