@@ -126,7 +126,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© <span id="year">2026</span> JVK Auto Service &amp; Sales</span>
+    <span>© <span id="copyright-year">2026</span> JVK Auto Service &amp; Sales</span>
     <span>Website redesigned by <a class="granet-link" href="https://granet.tech" target="_blank" rel="noopener">GraNet IT Solutions</a></span>
   </div>
 </footer>
@@ -178,7 +178,7 @@
   }
 </script>
 
-<script defer src="assets/js/year.js"></script>
+<script>document.getElementById('copyright-year').textContent = new Date().getFullYear();</script>
 
 </body>
 </html>
