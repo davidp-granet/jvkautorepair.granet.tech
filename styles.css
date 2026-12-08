@@ -459,7 +459,7 @@ h1 {
   gap: 30px;
 }
 
-.btn-sales {
+.btn-used-cars {
   --btn-bg-glow-color: #111827;
   background: linear-gradient(135deg, var(--btn-bg-glow-color), #374151);
 }
