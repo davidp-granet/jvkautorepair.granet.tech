@@ -41,6 +41,15 @@ img {
   display: block;
 }
 
+button {
+  all: unset;
+  cursor: pointer; /* Restore pointer cursor */
+}
+
+button:focus-visible {
+  outline: solid #000 2px;
+}
+
 button,
 input,
 textarea,
