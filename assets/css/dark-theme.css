@@ -1,12 +1,8 @@
 :root {
   --bg: #08090c;
   --bg-2: #11141b;
-  --panel: #171b24;
-  --panel-2: #ffffff;
-  --text: #f6f7fb;
+  --text-color: #f6f7fb;
   --muted: #bac2d3;
-  --dark-text: #151923;
-  --dark-muted: #5b6474;
   --red: #b80f1f;
   --red-2: #e11d2f;
   --gold: #f7c45f;
@@ -21,16 +17,17 @@
   background: rgba(8, 9, 12, .82);
 }
 
-.topbar {
-  background: rgba(255, 255, 255, .04);
-}
-
-.nav-links a:not(.btn):hover,
-.nav-links a.active {
+.nav-links a:not(.btn):hover {
   color: #fff;
 }
 
 .marquee-image-hero {
   background: #050608;
   border-bottom: 1px solid var(--line);
+}
+
+.btn-ghost {
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid var(--line);
+  box-shadow: none;
 }

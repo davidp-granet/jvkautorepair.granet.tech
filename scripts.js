@@ -35,36 +35,36 @@ document.addEventListener('click', event => {
 
 // Deal modal
 
-const seasonalModal = document.querySelector('[data-seasonal-modal]');
-const seasonalOpeners = document.querySelectorAll('[data-seasonal-open]');
-const seasonalClosers = document.querySelectorAll('[data-seasonal-close]');
-let seasonalModalLastFocus = null;
+const dealModal = document.querySelector('[data-deal-modal]');
+const dealModalOpeners = document.querySelectorAll('[deal-modal-open]');
+const dealModalClosers = document.querySelectorAll('[deal-modal-close]');
+let dealModalLastFocus = null;
 
-function openSeasonalModal() {
-  if (!seasonalModal) return;
-  seasonalModalLastFocus = document.activeElement;
-  seasonalModal.classList.add('is-open');
-  seasonalModal.setAttribute('aria-hidden', 'false');
+function openDealModal() {
+  if (!dealModal) return;
+  dealModalLastFocus = document.activeElement;
+  dealModal.classList.add('is-open');
+  dealModal.setAttribute('aria-hidden', 'false');
   document.body.classList.add('modal-open');
-  const dialog = seasonalModal.querySelector('.seasonal-modal-dialog');
+  const dialog = dealModal.querySelector('.deal-modal-dialog');
   if (dialog) dialog.focus();
 }
 
-function closeSeasonalModal() {
+function closeDealModal() {
   const dealImg = document.getElementById('deal-modal-img');
   dealImg.setAttribute('src', '');
 
-  if (!seasonalModal) return;
-  seasonalModal.classList.remove('is-open');
-  seasonalModal.setAttribute('aria-hidden', 'true');
+  if (!dealModal) return;
+  dealModal.classList.remove('is-open');
+  dealModal.setAttribute('aria-hidden', 'true');
   document.body.classList.remove('modal-open');
 
-  if (seasonalModalLastFocus && typeof seasonalModalLastFocus.focus === 'function') {
-    seasonalModalLastFocus.focus();
+  if (dealModalLastFocus && typeof dealModalLastFocus.focus === 'function') {
+    dealModalLastFocus.focus();
   }
 }
 
-seasonalOpeners.forEach((opener) => {
+dealModalOpeners.forEach((opener) => {
   opener.addEventListener('click', (event) => {
     event.preventDefault();
 
@@ -88,22 +88,22 @@ seasonalOpeners.forEach((opener) => {
       }
     }
 
-    openSeasonalModal();
-    document.querySelector('.seasonal-modal .custom-scrollbar').scrollTo(0, 0);
+    openDealModal();
+    document.querySelector('.deal-modal .custom-scrollbar').scrollTo(0, 0);
   });
 });
 
-seasonalClosers.forEach((closer) => closer.addEventListener('click', closeSeasonalModal));
-seasonalClosers.forEach((closer) => closer.addEventListener('keydown', event => {
-  if ((event.key === 'Enter' || event.key === ' ') && seasonalModal && seasonalModal.classList.contains('is-open')) {
+dealModalClosers.forEach((closer) => closer.addEventListener('click', closeDealModal));
+dealModalClosers.forEach((closer) => closer.addEventListener('keydown', event => {
+  if ((event.key === 'Enter' || event.key === ' ') && dealModal && dealModal.classList.contains('is-open')) {
     event.preventDefault();
-    closeSeasonalModal();
+    closeDealModal();
   }
 }));
 
 document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && seasonalModal && seasonalModal.classList.contains('is-open')) {
-    closeSeasonalModal();
+  if (event.key === 'Escape' && dealModal && dealModal.classList.contains('is-open')) {
+    closeDealModal();
   }
 });
 
@@ -123,7 +123,7 @@ document.addEventListener('click', event => {
   }
 });
 
-// End Seasonal modal
+// End Deal modal
 
 const topLinks = document.querySelectorAll('a[href="/"]');
 topLinks.forEach(elem => {
