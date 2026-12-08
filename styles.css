@@ -43,7 +43,8 @@ img {
 
 button,
 input,
-textarea {
+textarea,
+select {
   font: inherit;
 }
 
@@ -241,6 +242,7 @@ h1 {
 .service-card p {
   color: var(--muted);
   margin: .5rem 0 0;
+  padding-bottom: 1rem;
 }
 
 .text-link {
@@ -323,12 +325,8 @@ h1 {
   gap: 16px;
 }
 
-#dropOffTime {
-  background-color: #fff;
-}
-
+#dropOffTime,
 #dropOffCar {
-  font: inherit;
   background-color: #fff;
 }
 
@@ -549,7 +547,6 @@ h1 {
 
 .service-card-linked .service-cta {
   margin-top: auto;
-  padding-top: 1rem;
 }
 
 /* 2026-06 tightening: light theme, header CTA buttons, and reviews */
