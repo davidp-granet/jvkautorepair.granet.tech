@@ -95,9 +95,12 @@ textarea {
   position: sticky;
   top: 0;
   z-index: 99999;
-  background: rgba(8, 9, 12, .82);
-  -webkit-backdrop-filter: blur(18px);
-  backdrop-filter: blur(18px);
+  background-color: #fff;
+  background-image: url('assets/img/dave-sherrill-48elRjHbXRY-unsplash-q75.webp');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position-y: center;
+  box-shadow: 0px 10px 30px black;
 }
 
 .nav {
@@ -125,9 +128,12 @@ textarea {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.05rem;
   color: var(--muted);
   font-weight: 800;
+  gap: .65rem;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  justify-content: flex-end;
 }
 
 .nav-toggle {
@@ -135,7 +141,7 @@ textarea {
 }
 
 .btn {
-  --btn-background-color: var(--red-2);
+  --btn-bg-glow-color: var(--red-2);
 
   display: inline-flex;
   align-items: center;
@@ -149,13 +155,13 @@ textarea {
   font-weight: 950;
   letter-spacing: .01em;
   cursor: pointer;
-  box-shadow: 0 12px 36px rgb(from var(--btn-background-color) r g b / 25%);
+  box-shadow: 0 12px 36px rgb(from var(--btn-bg-glow-color) r g b / 25%);
   transition: transform .18s ease, box-shadow .18s ease;
 }
 
 .btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 18px 46px rgb(from var(--btn-background-color) r g b / 40%);
+  box-shadow: 0 18px 46px rgb(from var(--btn-bg-glow-color) r g b / 40%);
 }
 
 .btn-small {
@@ -223,11 +229,12 @@ h1 {
 }
 
 .service-card {
-  border: 1px solid var(--line);
+  border: 1px solid #e1e5ee;
   border-radius: var(--radius);
-  background: linear-gradient(160deg, rgba(255, 255, 255, .1), rgba(255, 255, 255, .045));
+  background: #fff;
   padding: 1.45rem;
-  box-shadow: 0 18px 60px rgba(0, 0, 0, .18);
+  box-shadow: var(--shadow);
+  color: var(--text-color);
 }
 
 .card-icon {
@@ -359,8 +366,9 @@ h1 {
 }
 
 .site-footer {
-  background: #06070a;
-  border-top: 1px solid var(--line);
+  background: #fff;
+  color: var(--text-color);
+  border-top: 1px solid #e1e5ee;
   padding-top: 3.5rem;
 }
 
@@ -394,12 +402,8 @@ h1 {
   width: fit-content;
 }
 
-.site-footer a:hover {
-  color: var(--gold);
-}
-
 .footer-bottom {
-  border-top: 1px solid var(--line);
+  border-top: 1px solid #e1e5ee;
   padding: 1rem 1.25rem;
   display: flex;
   justify-content: center;
@@ -411,6 +415,7 @@ h1 {
 
 .marquee-image-hero {
   width: 100%;
+  background: #fff;
 }
 
 .marquee-image-link {
@@ -432,7 +437,7 @@ h1 {
 
 .link-hub-section {
   padding: 3rem 0 4.5rem;
-  background: linear-gradient(180deg, #08090c 0%, #11141b 100%);
+  background: linear-gradient(180deg, #fff 0%, #f4f6fb 100%);
 }
 
 .link-hub-head {
@@ -460,8 +465,9 @@ h1 {
 }
 
 .btn-uhaul {
-  background: var(--uhaul-orange);
-  color: #160800;
+  --btn-bg-glow-color: var(--uhaul-orange);
+  background: linear-gradient(135deg, var(--uhaul-orange), #ff9f1c);
+  color: #1f1300 !important;
 }
 
 .deal-card {
@@ -575,45 +581,9 @@ h1 {
   z-index: -1;
 }
 
-.site-header {
-  background-color: #fff;
-  background-image: url('assets/img/dave-sherrill-48elRjHbXRY-unsplash-q75.webp');
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position-y: center;
-  box-shadow: 0px 10px 30px black;
-}
-
-.service-nav-links,
-.nav-links {
-  gap: .65rem;
-  color: var(--muted);
-  flex-wrap: nowrap;
-  white-space: nowrap;
-  justify-content: flex-end;
-}
-
-.nav-links .btn {
-  color: #fff;
-}
-
 .btn-sales {
-  --btn-background-color: #111827;
-  background: linear-gradient(135deg, var(--btn-background-color), #374151);
-}
-
-.btn-uhaul {
-  --btn-background-color: var(--uhaul-orange);
-  background: linear-gradient(135deg, var(--uhaul-orange), #ff9f1c);
-  color: #1f1300 !important;
-}
-
-.marquee-image-hero {
-  background: #fff;
-}
-
-.link-hub-section {
-  background: linear-gradient(180deg, #fff 0%, #f4f6fb 100%);
+  --btn-bg-glow-color: #111827;
+  background: linear-gradient(135deg, var(--btn-bg-glow-color), #374151);
 }
 
 .link-hub-head p,
@@ -621,35 +591,8 @@ h1 {
   color: var(--muted);
 }
 
-.service-card {
-  background: #fff;
-  color: var(--text-color);
-  border: 1px solid #e1e5ee;
-  box-shadow: var(--shadow);
-}
-
-.service-card p {
-  color: var(--muted);
-}
-
-.site-footer {
-  background: #fff;
-  color: var(--text-color);
-  border-top: 1px solid #e1e5ee;
-}
-
-.site-footer p,
-.site-footer a,
-.footer-bottom {
-  color: var(--muted);
-}
-
 .site-footer a:hover {
   color: var(--red);
-}
-
-.footer-bottom {
-  border-top: 1px solid #e1e5ee;
 }
 
 .business-hours-summary {
@@ -993,9 +936,9 @@ body.modal-open {
     width: 44px;
     height: 44px;
     place-content: center;
-    border: 1px solid var(--line);
+    border: 1px solid #d7dce7;
     border-radius: 14px;
-    background: rgba(255, 255, 255, .05);
+    background: #fff;
     cursor: pointer;
   }
 
@@ -1003,7 +946,7 @@ body.modal-open {
     display: block;
     width: 22px;
     height: 2px;
-    background: #fff;
+    background: var(--text-color);
   }
 
   .service-nav-links {
@@ -1019,9 +962,9 @@ body.modal-open {
     display: none;
     grid-template-columns: 1fr;
     padding: 1rem;
-    border: 1px solid var(--line);
+    border: 1px solid #e1e5ee;
     border-radius: 20px;
-    background: rgba(8, 9, 12, .98);
+    background: #fff;
     box-shadow: var(--shadow);
     max-height: calc(100dvh - 75px);
     overflow-y: auto;
@@ -1033,21 +976,6 @@ body.modal-open {
 
   .nav-links a {
     padding: .65rem .8rem;
-  }
-
-  .nav-toggle {
-    border-color: #d7dce7;
-    background: #fff;
-  }
-
-  .nav-toggle span.burger-line {
-    background: var(--text-color);
-  }
-
-  .nav-links {
-    background: #fff;
-    border-color: #e1e5ee;
-    box-shadow: var(--shadow);
   }
 
   .nav-links > .nav-contact-button {
