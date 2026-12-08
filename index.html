@@ -29,7 +29,7 @@
 
   <!-- CSS -->
   <!-- <link rel="stylesheet" href="https://www.w3schools.com/w3css/6/w3.css"> -->
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=2026_12_07">
   <link rel="preload" href="/assets/css/jvk-messenger-button.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="/assets/css/jvk-messenger-button.css"></noscript>
 
@@ -540,6 +540,7 @@
         <label class="text-label">Preferred drop off time:<input id="dropOffTime" name="dropOffTime" type="datetime-local" style="background-color: white;"></label>
         <script>
           (() => {
+            // Set the minimum drop off date to the current date
             const dropOffTime = document.getElementById('dropOffTime');
             dropOffTime.setAttribute('min', new Date().toISOString().slice(0, 10) + 'T00:00');
           })();
@@ -557,14 +558,17 @@
           <label class="text-label">Car year:<input type="text" name="car_year" placeholder="2016"></label>
         </div>
 
-        <div class="form-row">
-          <label class="text-label">Car make:<input type="text" name="car_make" placeholder="Ford"></label>
-          <label class="text-label">Car model:<input type="text" name="car_model" placeholder="Explorer"></label>
-        </div>
+        <label class="text-label">
+          Car make and model:
+          <input type="text" name="car_make_and_model" placeholder="Ford Explorer">
+        </label>
 
-        <label class="text-label">Promo Code:<input id="promo-code" name="promo" type="text"></label>
+        <label class="text-label" id="subject-label">
+          Subject:
+          <input name="subject" type="text">
+        </label>
 
-        <label class="text-label">Message<textarea name="message" rows="7" required style="resize: vertical;"></textarea></label>
+        <label class="text-label">Message:<textarea name="message" rows="7" required style="resize: vertical;"></textarea></label>
 
         <input type="hidden" name="challenge_response" value="">
 
@@ -888,7 +892,7 @@
 </div>
 
 <script defer src="assets/js/deals.js?v=2026_12_07a"></script>
-<script defer src="/scripts.js"></script>
+<script defer src="/scripts.js?v=2026_12_07"></script>
 
 <!--
   Deals are hidden by default until the style tag below is deleted.

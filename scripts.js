@@ -229,12 +229,11 @@ function buildMessage(fields) {
 
   let vehicleInfo = '';
 
-  const vehicleBuildInfo = clean([
-    clean(fields.car_color),
-    clean(fields.car_year),
-    clean(fields.car_make),
-    clean(fields.car_model)
-  ].join(' ').replace(/\s+/g, ' '));
+  const vehicleBuildInfo = clean(
+    clean(fields.car_color) + ' ' +
+    clean(fields.car_year) + ' ' +
+    clean(fields.car_make_and_model)
+  );
 
   if (vehicleBuildInfo) {
     vehicleInfo = 'Vehicle: ' + vehicleBuildInfo + '\n';
@@ -243,8 +242,8 @@ function buildMessage(fields) {
   const message = 'Message:\n' + clean(fields.message) + '\n';
 
   let promoCode = '';
-  if (clean(fields.promo) !== '') {
-    promoCode = 'Promo Code: ' + clean(fields.promo) + '\n';
+  if (clean(fields.subject) !== '') {
+    promoCode = 'Promo Code: ' + clean(fields.subject) + '\n';
   }
 
   return '```' +

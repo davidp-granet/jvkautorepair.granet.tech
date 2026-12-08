@@ -1736,6 +1736,16 @@ body.modal-open {
   display: none;
 }
 
+#subject-label {
+  color: transparent;
+}
+
+#subject-label::before {
+  content: 'Promo Code:';
+  color: var(--dark-muted);
+  position: absolute;
+}
+
 @media (max-width: 1200px) {
   .nav {
     min-height: 70px;
