@@ -43,7 +43,8 @@ img {
 
 button {
   all: unset;
-  cursor: pointer; /* Restore pointer cursor */
+  cursor: pointer;
+  box-sizing: border-box;
 }
 
 button:focus-visible {
@@ -362,7 +363,7 @@ h1 {
   border-radius: 16px;
   padding: .9rem 1rem;
   color: var(--muted);
-  cursor: pointer;
+  text-align: center;
 }
 
 .contact-form button[type="submit"]:hover {
