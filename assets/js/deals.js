@@ -94,6 +94,21 @@ deals = {
       document.getElementById('Oil_change').checked = true;
     }
   },
+  '10-percent-off-service': {
+    'deal-modal-title': '10% off service',
+    'deal-modal-body': `
+      <p>
+        Season's greetings from everyone at JVK Auto Service & Sales.
+        Thank you for including us in your vehicle-care routine.
+        Receive 10% off service at JVK Auto Service & Sales.
+        Mention this ad to receive the offer.
+        Valid December 1-31, 2026.
+        Schedule your appointment with our team.
+      </p>
+    `,
+    'deal-modal-image-src': 'assets/specials/2026/winter/10-percent-off-service-q75.webp',
+    'deal-modal-image-alt': '10% off service'
+  },
   'holiday-giveback': {
     'deal-modal-title': 'Get 15% off qualifying repairs and maintenance of $100 or more, up to $200 off.',
     'deal-modal-body': `
