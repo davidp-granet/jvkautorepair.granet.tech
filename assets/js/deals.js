@@ -3,7 +3,7 @@ currentDeal = null;
 
 /*
 Reusable elements
-<p><a href="#contact" onclick="closeSeasonalModal()">Contact</a> JVK Auto Service and Sales to book.</p>
+<p><a href="#contact" onclick="closeDealModal()">Contact</a> JVK Auto Service and Sales to book.</p>
 <p>📞 Call <a href="tel:+16034212678">(603) 421-2678</a> to book with JVK Auto Service & Sales.</p>
 <p>📍 We're at <a href="https://maps.app.goo.gl/dwxkVYmWBmCTRs2DA" target="_blank" rel="noopener">6 Folsom Rd in Derry, NH.</a></p>
 */
@@ -11,7 +11,7 @@ Reusable elements
 const dealElements = {
   phone: '<a href="tel:+16034212678">(603) 421-2678</a>',
   address: '<a href="https://maps.app.goo.gl/dwxkVYmWBmCTRs2DA" target="_blank" rel="noopener">6 Folsom Rd in Derry, NH.</a>',
-  contact: '<a href="#contact" onclick="closeSeasonalModal()">Contact</a>'
+  contact: '<a href="#contact" onclick="closeDealModal()">Contact</a>'
 }
 
 deals = {

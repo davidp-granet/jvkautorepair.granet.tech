@@ -28,7 +28,6 @@
   <link rel="preload" as="image" href="/assets/seasonal/winter/christmas-banner-q75.webp" fetchpriority="high">
 
   <!-- CSS -->
-  <!-- <link rel="stylesheet" href="https://www.w3schools.com/w3css/6/w3.css"> -->
   <link rel="stylesheet" href="/styles.css?v=2026_12_07">
   <link rel="preload" href="/assets/css/jvk-messenger-button.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="/assets/css/jvk-messenger-button.css"></noscript>
@@ -49,7 +48,6 @@
 </head>
 <body>
 
-<a class="skip-link" href="#main">Skip to content</a>
 <div class="main-backdrop"></div>
 <header class="site-header" data-header="">
   <nav class="nav" aria-label="Main navigation">
@@ -58,9 +56,8 @@
       <img src="/assets/img/jvk-auto.svg" alt="JVK AUTO" height="64" width="90.156">
     </a>
     <div class="service-nav-links">
-      <!-- <button class="btn-small nav-contact-button" type="button" data-contact-open="">Contact Us</button> -->
       <a class="btn-small nav-contact-button" href="#contact">Contact Us</a>
-      <a class="btn btn-small btn-sales" href="https://www.jvkautos.com/cars-for-sale" target="_blank" rel="noopener">Browse Used Cars</a>
+      <a class="btn btn-small btn-used-cars" href="https://www.jvkautos.com/cars-for-sale" target="_blank" rel="noopener">Browse Used Cars</a>
       <a class="btn btn-small btn-uhaul" href="https://www.uhaul.com/Locations/Truck-Rentals-near-Derry-NH-03038/037572/" target="_blank" rel="noopener">U-Haul</a>
       <a class="btn btn-small" href="#contact">Book Service</a>
       <!-- <a class="btn btn-small" href="https://myalp.io/nuatgx" target="_blank" rel="noopener">Book Service</a> -->
@@ -73,14 +70,12 @@
     </button>
     <div class="nav-links custom-scrollbar" id="nav-links" data-nav-links="">
       <a class="btn-small nav-contact-button" href="/">Home</a>
-      <!-- <button class="btn-small nav-contact-button" type="button" data-seasonal-open>Deals</button> -->
       <a class="btn-small nav-contact-button" href="#deals">Deals</a>
       <a class="btn-small nav-contact-button" href="#services">Services</a>
       <a class="btn-small nav-contact-button" href="#reviews">Reviews</a>
       <a class="btn-small nav-contact-button" href="#faq">FAQ</a>
       <a class="btn-small nav-contact-button" href="#contact">Contact Us</a>
-      <!-- <button class="btn-small nav-contact-button" type="button" data-contact-open="">Contact Us</button> -->
-      <a class="btn btn-small btn-sales" href="https://www.jvkautos.com/cars-for-sale" target="_blank" rel="noopener">Browse Used Cars</a>
+      <a class="btn btn-small btn-used-cars" href="https://www.jvkautos.com/cars-for-sale" target="_blank" rel="noopener">Browse Used Cars</a>
       <a class="btn btn-small btn-uhaul" href="https://www.uhaul.com/Locations/Truck-Rentals-near-Derry-NH-03038/037572/" target="_blank" rel="noopener">U-Haul</a>
       <a class="btn btn-small" href="#contact">Book Service</a>
       <!-- <a class="btn btn-small" href="https://myalp.io/nuatgx" target="_blank" rel="noopener">Book Service</a> -->
@@ -89,11 +84,14 @@
 </header>
 
 <main id="main">
-<section class="marquee-image-hero" aria-label="JVK homepage mountain banner">
+<section class="marquee-image-hero" aria-label="JVK homepage banner">
   <div class="marquee-image-link">
     <a href="#deals">
       <img id="main-image" src="/assets/seasonal/winter/christmas-banner-q75.webp" alt="JVK Seasonal Banner">
-      <!-- Commented out because there's only one banner image at this time -->
+      <!--
+        Commented out because there's only one banner image at this time.
+        This code updates the banner image every 30 seconds.
+      -->
       <!-- <script>
         (function () {
           function updateBannerImage(firstRun = false) {
@@ -131,37 +129,14 @@
 
 <section id="deals" class="link-hub-section" aria-label="Primary customer actions">
   <div class="container">
-    <div class="link-hub-head reveal is-visible">
+    <div class="link-hub-head">
       <p class="eyebrow">Weekly Deals</p>
     </div>
     <div class="link-hub-grid">
 
-      <style>
-        .deal-card img {
-          width: 100%;
-        }
-
-        .deal-data {
-          padding: 0.01em 16px;
-        }
-
-        .deal-data b {
-          display: block;
-          padding-top: 0.5rem;
-        }
-
-        #deal-modal-body a {
-          color: var(--red);
-        }
-
-        #deal-modal-book-btn {
-          margin-top: 0;
-        }
-      </style>
-
       <!--
 
-      <div expires="2026/11/30" class="deal-card move-up-on-hover" data-seasonal-open onclick="currentDeal=deals['20-off-syn-oil-change']">
+      <a href="javascript:void(0)" expires="2026/11/30" class="deal-card move-up-on-hover" deal-modal-open onclick="currentDeal=deals['20-off-syn-oil-change']">
         <img src="assets/specials/2026/fall/syn-oil-change-q75.webp" alt="$20 off a full synthetic oil change">
         <div class="deal-data">
           <b>$20 off full synthetic oil change</b>
@@ -170,10 +145,9 @@
             Click for more details
           </p>
         </div>
-      </div>
-      -->
+      </a>
 
-      <div expires="2026/12/07" class="deal-card move-up-on-hover" data-seasonal-open onclick="currentDeal=deals['10-off-oil-change']">
+      <a href="javascript:void(0)" expires="2026/12/07" class="deal-card move-up-on-hover" deal-modal-open onclick="currentDeal=deals['10-off-oil-change']">
         <img src="assets/specials/2026/winter/929075631_122194543022625711_2741174601700098153_n-q75.webp" alt="$10 off conventional oil change">
         <div class="deal-data">
           <b>$10 off conventional oil change</b>
@@ -182,9 +156,11 @@
             Click for more details
           </p>
         </div>
-      </div>
+      </a>
 
-      <div expires="2026/12/14" class="deal-card move-up-on-hover" data-seasonal-open onclick="currentDeal=deals['christmas-battery-special']">
+      -->
+
+      <a href="javascript:void(0)" expires="2026/12/14" class="deal-card move-up-on-hover" deal-modal-open onclick="currentDeal=deals['christmas-battery-special']">
         <img src="assets/specials/2026/winter/christmas-special-q75.webp" alt="Save $25 on service of $200 or more. Plus a FREE battery test.">
         <div class="deal-data">
           <b>Christmas Special</b>
@@ -193,9 +169,9 @@
             Click for more details
           </p>
         </div>
-      </div>
+      </a>
 
-      <div expires="2026/12/31" class="deal-card move-up-on-hover" data-seasonal-open onclick="currentDeal=deals['free-safety-check']">
+      <a href="javascript:void(0)" expires="2026/12/31" class="deal-card move-up-on-hover" deal-modal-open onclick="currentDeal=deals['free-safety-check']">
         <img src="assets/specials/2026/winter/free-safety-check-christmas-q75-cropped.webp" alt="Free Safety Check">
         <div class="deal-data">
           <b>Free safety check</b>
@@ -204,9 +180,9 @@
             Click for more details
           </p>
         </div>
-      </div>
+      </a>
 
-      <div expires="2026/12/31" class="deal-card move-up-on-hover" data-seasonal-open onclick="currentDeal=deals['holiday-giveback']">
+      <a href="javascript:void(0)" expires="2026/12/31" class="deal-card move-up-on-hover" deal-modal-open onclick="currentDeal=deals['holiday-giveback']">
         <img src="assets/specials/2026/winter/holiday-giveback-q75.webp" alt="Get 15% off qualifying repairs and maintenance of $100 or more, up to $200 off.">
         <div class="deal-data">
           <b>Holiday Giveback</b>
@@ -215,9 +191,9 @@
             Click for more details
           </p>
         </div>
-      </div>
+      </a>
 
-      <div expires="2027/01/31" class="deal-card move-up-on-hover" data-seasonal-open onclick="currentDeal=deals['diehard-battery']">
+      <a href="javascript:void(0)" expires="2027/01/31" class="deal-card move-up-on-hover" deal-modal-open onclick="currentDeal=deals['diehard-battery']">
         <img src="assets/specials/2026/fall/2026-11-01-q75.webp" alt="Get up to $25 back with the purchase and installation of a qualifying DieHard battery!">
         <div class="deal-data">
           <b>DieHard battery deal</b>
@@ -226,97 +202,11 @@
             Click for more details
           </p>
         </div>
-      </div>
+      </a>
 
-      <!-- <a class="hub-card move-up-on-hover hub-sales reveal is-visible" href="#contact">
-        <strong>Free safety check</strong>
-        <small>Click for more details.</small>
-      </a>
-      <a class="hub-card move-up-on-hover hub-sales reveal is-visible" href="#contact">
-        <img src="assets/specials/2026/fall/2026-11-01-q75.webp" alt="" style="width:100%">
-        <small>Click for more details.</small>
-      </a> -->
-
-      <!-- <a class="hub-card move-up-on-hover hub-sales reveal is-visible" href="#contact">
-        <span class="hub-icon">🔧</span>
-        <strong>Book Auto Service</strong>
-        <small>Schedule repairs through AutoLeap</small>
-      </a>
-      <a class="hub-card move-up-on-hover hub-sales reveal delay-1 is-visible" href="https://www.uhaul.com/Locations/Truck-Rentals-near-Derry-NH-03038/037572/" target="_blank" rel="noopener">
-        <span class="hub-icon">📦</span>
-        <strong>Reserve U-Haul</strong>
-        <small>Go to JVK&rsquo;s official U-Haul page</small>
-      </a>
-      <a class="hub-card move-up-on-hover hub-sales reveal delay-2 is-visible" href="https://www.jvkautos.com/cars-for-sale" target="_blank" rel="noopener">
-        <span class="hub-icon">🚘</span>
-        <strong>Browse Used Cars</strong>
-        <small>Current inventory, pricing, and photos</small>
-      </a>
-      <a class="hub-card move-up-on-hover hub-sales reveal is-visible" href="#services">
-        <span class="hub-icon">📋</span>
-        <strong>View Services</strong>
-        <small>Diagnostics, brakes, tires, A/C, maintenance</small>
-      </a> -->
     </div>
 
     <noscript>Please enable JavaScript to see our current deals.</noscript>
-
-    <style>
-      .jvk-deal-button {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        width: fit-content;
-        white-space: nowrap;
-        margin-left: 50%;
-        transform: translateX(-50%);
-
-        margin-top: 2rem;
-        min-height: 52px;
-        padding: 0 20px;
-
-        border: 0;
-        border-radius: 999px;
-        background: #0866ff;
-        color: #ffffff;
-
-        font-family: Arial, Helvetica, sans-serif;
-        font-size: 16px;
-        font-weight: 700;
-        line-height: 1;
-        text-decoration: none;
-
-        box-shadow:
-          0 8px 24px rgba(0, 0, 0, 0.22),
-          0 2px 6px rgba(0, 0, 0, 0.16);
-
-        transition:
-          transform 160ms ease,
-          box-shadow 160ms ease,
-          background-color 160ms ease;
-      }
-
-      .jvk-deal-button:hover {
-        background: #075ce5;
-        color: #ffffff;
-        transform: translateX(-50%) translateY(-2px);
-        box-shadow:
-          0 12px 28px rgba(0, 0, 0, 0.26),
-          0 3px 8px rgba(0, 0, 0, 0.18);
-      }
-
-      .jvk-deal-button:active {
-        transform: translateX(-50%) translateY(0);
-      }
-
-      .jvk-deal-button:focus-visible {
-        outline: 3px solid #ffffff;
-        outline-offset: 3px;
-        box-shadow:
-          0 0 0 6px #0866ff,
-          0 8px 24px rgba(0, 0, 0, 0.22);
-      }
-    </style>
 
     <a
       class="jvk-deal-button"
@@ -332,47 +222,47 @@
 
 <section class="section" id="services">
   <div class="container">
-    <div class="section-head reveal is-visible">
+    <div class="section-head">
       <h2>Auto Repair Services</h2>
       <p>Choose the service that fits what is going on with your vehicle, then book online or call the shop directly.</p>
     </div>
     <div class="service-grid services-list-grid">
-      <article class="service-card service-card-linked reveal is-visible">
+      <article class="service-card service-card-linked">
         <span class="card-icon">🛑</span>
         <h3>Brake Repair</h3>
         <p>Pads, rotors, calipers, brake fluid, brake noise, vibration, and safety inspections.</p>
         <a class="text-link service-cta" href="#contact" onclick="document.getElementById('Brake_service').checked = true;">Schedule this service →</a>
       </article>
 
-      <article class="service-card service-card-linked reveal is-visible">
+      <article class="service-card service-card-linked">
         <span class="card-icon">💡</span>
         <h3>Check Engine Light</h3>
         <p>Check engine lights, warning lights, sensor issues, and deep troubleshooting.</p>
         <a class="text-link service-cta" href="#contact" onclick="document.getElementById('Check_engine_light').checked = true;">Schedule this service →</a>
       </article>
 
-      <article class="service-card service-card-linked reveal is-visible">
+      <article class="service-card service-card-linked">
         <span class="card-icon">🛢️</span>
         <h3>Oil Change</h3>
         <p>Oil changes, filters, fluids, belts, hoses, batteries, tune-ups, and manufacturer mileage maintenance.</p>
         <a class="text-link service-cta" href="#contact" onclick="document.getElementById('Oil_change').checked = true;">Schedule this service →</a>
       </article>
 
-      <article class="service-card service-card-linked reveal is-visible">
+      <article class="service-card service-card-linked">
         <span class="card-icon">🛞</span>
         <h3>Tire Rotation</h3>
         <p>Tire repair, mounting, balancing, shocks, struts, steering, suspension noise, and ride-quality concerns.</p>
         <a class="text-link service-cta" href="#contact" onclick="document.getElementById('Tire_service').checked = true;">Schedule this service →</a>
       </article>
 
-      <article class="service-card service-card-linked reveal is-visible">
+      <article class="service-card service-card-linked">
         <span class="card-icon">❄️</span>
         <h3>A/C, Heating &amp; Cooling</h3>
         <p>A/C service, heat concerns, radiator issues, coolant leaks, overheating, fans, thermostats, and seasonal checks.</p>
         <a class="text-link service-cta" href="#contact" onclick="document.getElementById('Heat_and_AC_service').checked = true;">Schedule this service →</a>
       </article>
 
-      <article class="service-card service-card-linked reveal is-visible">
+      <article class="service-card service-card-linked">
         <span class="card-icon">⚙️</span>
         <h3>Other Vehicle Issues</h3>
         <p> Drivability complaints, no-starts, electrical faults, and other mechanical work that your vehicle requires.</p>
@@ -384,7 +274,7 @@
 
 <section class="section reviews-section" id="reviews">
   <div class="container">
-    <div class="section-head reveal is-visible">
+    <div class="section-head">
       <p class="eyebrow">Customer Reviews</p>
       <a class="btn btn-ghost" href="https://maps.app.goo.gl/hDKbHTiXttDYE8j6A" target="_blank" rel="noopener">
         <img class="google-icon" src="assets/favicons/google-favicon.png" width="32" height="32" alt="Google Icon">
@@ -392,7 +282,7 @@
       </a>
     </div>
     <div class="reviews-grid">
-      <a href="https://maps.app.goo.gl/a3qEnNQrhWf66QxW6" class="move-up-on-hover reveal is-visible" target="_blank" rel="noopener">
+      <a href="https://maps.app.goo.gl/a3qEnNQrhWf66QxW6" class="move-up-on-hover" target="_blank" rel="noopener">
         <article class="review-card">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>I highly recommend this mechanic. He was honest, professional, and very knowledgeable. We have used him several times now. He took the time to explain what needed to be done every time, gave a fair price, and completed the work in a timely manner.</blockquote>
@@ -400,7 +290,7 @@
           <img class="google-icon" src="assets/favicons/google-favicon.png" width="32" height="32" alt="Google Icon">
         </article>
       </a>
-      <a href="https://maps.app.goo.gl/g5YZFtEYWosumy7m7" class="move-up-on-hover reveal delay-1 is-visible" target="_blank" rel="noopener">
+      <a href="https://maps.app.goo.gl/g5YZFtEYWosumy7m7" class="move-up-on-hover" target="_blank" rel="noopener">
         <article class="review-card">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>Jon has taken care of my family&rsquo;s cars for 8 years now and he&rsquo;s never steered me wrong. Anything he&rsquo;s quoted always comes in lower and I trust him with my safety. You can see them working on your car from the waiting room and they don&rsquo;t skip any steps.</blockquote>
@@ -408,7 +298,7 @@
           <img class="google-icon" src="assets/favicons/google-favicon.png" width="32" height="32" alt="Google Icon">
         </article>
       </a>
-      <a href="https://maps.app.goo.gl/hv4XniTTRuRz7tgA9" class="move-up-on-hover reveal is-visible" target="_blank" rel="noopener">
+      <a href="https://maps.app.goo.gl/hv4XniTTRuRz7tgA9" class="move-up-on-hover" target="_blank" rel="noopener">
         <article class="review-card">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>I was referred by another shop to go to JVK. Jon and his team were very helpful and quick to repair my car within 1 day of dropping it off after another shop couldn&rsquo;t repair it. Jon is honest and his work is quality. I will be going back to JVK for all of my repairs.</blockquote>
@@ -416,7 +306,7 @@
           <img class="google-icon" src="assets/favicons/google-favicon.png" width="32" height="32" alt="Google Icon">
         </article>
       </a>
-      <a href="https://maps.app.goo.gl/DXiKQEt4jF6x9hdA9" class="move-up-on-hover reveal is-visible" target="_blank" rel="noopener">
+      <a href="https://maps.app.goo.gl/DXiKQEt4jF6x9hdA9" class="move-up-on-hover" target="_blank" rel="noopener">
         <article class="review-card">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>I am a COVID Nurse who travels. I rely on a car that will be reliable and ready to take me to work. I called and received a free estimate performed in a very TIMELY polite manner. Jim &amp; Jon run a tight ship, great customer service, friendly and what I rarely see TRUSTWORTHY.</blockquote>
@@ -424,7 +314,7 @@
           <img class="google-icon" src="assets/favicons/google-favicon.png" width="32" height="32" alt="Google Icon">
         </article>
       </a>
-      <a href="https://maps.app.goo.gl/Yke86MBABkaRjiPQ7" class="move-up-on-hover reveal is-visible" target="_blank" rel="noopener">
+      <a href="https://maps.app.goo.gl/Yke86MBABkaRjiPQ7" class="move-up-on-hover" target="_blank" rel="noopener">
         <article class="review-card">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>Very professional and straightforward answers. Have tried 3-4 other places for the same issue and no one gave me a straight answer or how much that will cost me. Five stars is at least I can do. This is my place for my cars.</blockquote>
@@ -432,7 +322,7 @@
           <img class="google-icon" src="assets/favicons/google-favicon.png" width="32" height="32" alt="Google Icon">
         </article>
       </a>
-      <a href="https://maps.app.goo.gl/LbiNgk6dbnrgxza16" class="move-up-on-hover reveal delay-2 is-visible" target="_blank" rel="noopener">
+      <a href="https://maps.app.goo.gl/LbiNgk6dbnrgxza16" class="move-up-on-hover" target="_blank" rel="noopener">
         <article class="review-card">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>Jvk did a great job on my truck. They kept it on budget even though several unexpected events occurred that made the project take longer than anticipated. My truck is in tip top shape now and I am super happy!</blockquote>
@@ -440,7 +330,7 @@
           <img class="google-icon" src="assets/favicons/google-favicon.png" width="32" height="32" alt="Google Icon">
         </article>
       </a>
-      <a href="https://maps.app.goo.gl/H8RbjDcCFNuHT1nRA" class="move-up-on-hover reveal is-visible" target="_blank" rel="noopener">
+      <a href="https://maps.app.goo.gl/H8RbjDcCFNuHT1nRA" class="move-up-on-hover" target="_blank" rel="noopener">
         <article class="review-card">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>JVK Auto is a great place to take your car. They are upfront and honest about your repairs and what needs to be fixed and are reasonably priced. They are the best place in the area to take your vehicle for repairs.</blockquote>
@@ -448,7 +338,7 @@
           <img class="google-icon" src="assets/favicons/google-favicon.png" width="32" height="32" alt="Google Icon">
         </article>
       </a>
-      <a href="https://maps.app.goo.gl/t3BhpUZtEcEuTnSR6" class="move-up-on-hover reveal is-visible" target="_blank" rel="noopener">
+      <a href="https://maps.app.goo.gl/t3BhpUZtEcEuTnSR6" class="move-up-on-hover" target="_blank" rel="noopener">
         <article class="review-card">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>I received very fast, same day service, despite them being shorthanded. Their focus is on the most sensible solution for their customers. No unnecessary costs and great service, explaining the issue and the solution very concisely.</blockquote>
@@ -456,7 +346,7 @@
           <img class="google-icon" src="assets/favicons/google-favicon.png" width="32" height="32" alt="Google Icon">
         </article>
       </a>
-      <!-- <a href="https://maps.app.goo.gl/XvANc6T2yYZPXKfVA" class="move-up-on-hover reveal is-visible" target="_blank" rel="noopener">
+      <!-- <a href="https://maps.app.goo.gl/XvANc6T2yYZPXKfVA" class="move-up-on-hover" target="_blank" rel="noopener">
         <article class="review-card">
           <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
           <blockquote>Great service and professionalism! JVK provides excellent customer service—reliable, responsive, and always goes above and beyond to make sure everything is done right. I appreciate their attention to detail and how easy they make the entire process. Highly recommend them to anyone looking for quality and trustworthiness!</blockquote>
@@ -470,31 +360,31 @@
 
 <section id="contact" class="section contact-section">
   <div class="container">
-    <div class="section-head reveal is-visible">
+    <div class="section-head">
       <p class="eyebrow">Contact</p>
     </div>
 
     <div class="contact-container">
       <form class="contact-form" id="contact-form">
 
-        <div class="contact-buttons" style="display: flex; gap: 10px; flex-wrap: wrap;">
+        <div class="contact-buttons">
           <a class="btn btn-small btn-ghost" href="tel:+16034212678">📞 Call</a>
           <a class="btn btn-small btn-ghost" href="mailto:jvkautoservice@gmail.com">✉️ Email</a>
           <a class="btn btn-small btn-ghost" href="https://maps.app.goo.gl/dwxkVYmWBmCTRs2DA" target="_blank" rel="noopener">📍 Maps</a>
         </div>
 
         <details>
-        <summary style="width: fit-content; cursor: pointer;">Business Hours</summary>
-        <div style="display: grid; grid-template-columns: 100px 100px; row-gap: .45rem; margin-top: .45rem;">
-          <span>Monday</span><span>8am-5pm</span>
-          <span>Tuesday</span><span>8am-6pm</span>
-          <span>Wednesday</span><span>8am-5pm</span>
-          <span>Thursday</span><span>8am-6pm</span>
-          <span>Friday</span><span>8am-5pm</span>
-          <span>Saturday</span><span>8am-12pm</span>
-          <span>Sunday</span><span>Closed</span>
-        </div>
-      </details>
+          <summary class="business-hours-summary">Business Hours</summary>
+          <div class="business-hours">
+            <span>Monday</span><span>8am-5pm</span>
+            <span>Tuesday</span><span>8am-6pm</span>
+            <span>Wednesday</span><span>8am-5pm</span>
+            <span>Thursday</span><span>8am-6pm</span>
+            <span>Friday</span><span>8am-5pm</span>
+            <span>Saturday</span><span>8am-12pm</span>
+            <span>Sunday</span><span>Closed</span>
+          </div>
+        </details>
 
         <div class="form-row">
           <label class="text-label">Name:<input type="text" name="name" autocomplete="name" required></label>
@@ -519,11 +409,11 @@
           <div class="form-col">
             <p class="text-label">Maintenance:</p>
 
-            <label class="checkbox-label"><input type="checkbox" id="Check_engine_light" name="Check_engine_light"><span>Check Engine Light Diagnosis <span class="deal" style="display: none;" expires="2026/10/30">FREE</span></span></label>
-            <label class="checkbox-label"><input type="checkbox" id="Oil_change" name="Oil_change"><span>Oil change <span class="deal" style="display: none;" expires="2026/10/30">15% off</span></span></label>
-            <label class="checkbox-label"><input type="checkbox" id="Tire_service" name="Tire_service"><span>Tire service: install, rotation, etc. <span class="deal" style="display: none;" expires="2026/10/30">15% off</span></span></label>
+            <label class="checkbox-label"><input type="checkbox" id="Check_engine_light" name="Check_engine_light"><span>Check Engine Light Diagnosis</span></label>
+            <label class="checkbox-label"><input type="checkbox" id="Oil_change" name="Oil_change"><span>Oil change</span></label>
+            <label class="checkbox-label"><input type="checkbox" id="Tire_service" name="Tire_service"><span>Tire service: install, rotation, etc.</span></label>
             <label class="checkbox-label"><input type="checkbox" id="Alignment" name="Alignment"><span>Alignment</span></label>
-            <label class="checkbox-label"><input type="checkbox" id="Brake_service" name="Brake_service"><span>Brake service: <span class="deal" style="display: none;" expires="2026/10/30">$50 off</span> brake pads, rotors, and calipers</span></label>
+            <label class="checkbox-label"><input type="checkbox" id="Brake_service" name="Brake_service"><span>Brake service: brake pads, rotors, and calipers</span></label>
           </div>
 
           <div class="form-col">
@@ -533,11 +423,11 @@
             <label class="checkbox-label"><input type="checkbox" id="Heat_and_AC_service" name="Heat_and_AC_service"><span>Heat & AC Service</span></label>
             <label class="checkbox-label"><input type="checkbox" id="Undercoating" name="Undercoating"><span>Undercoating</span></label>
             <label class="checkbox-label"><input type="checkbox" id="Snow_plow_service" name="Snow_plow_service"><span>Snow plow service and installations</span></label>
-            <label class="checkbox-label"><input type="checkbox" id="Winterization" name="Winterization"><span>Winterization: <span class="deal" style="display: none;" expires="2026/10/30">10% off</span> battery check, tire check, safety checks</span></label>
+            <label class="checkbox-label"><input type="checkbox" id="Winterization" name="Winterization"><span>Winterization: battery check, tire check, safety checks</span></label>
           </div>
         </div>
 
-        <label class="text-label">Preferred drop off time:<input id="dropOffTime" name="dropOffTime" type="datetime-local" style="background-color: white;"></label>
+        <label class="text-label">Preferred drop off time:<input id="dropOffTime" name="dropOffTime" type="datetime-local"></label>
         <script>
           (() => {
             // Set the minimum drop off date to the current date
@@ -547,7 +437,7 @@
         </script>
 
         <label class="text-label" for="dropOffCar">Will you be dropping off your vehicle?</label>
-        <select id="dropOffCar" class="input-field" name="dropOffCar" style="font: inherit; background-color: white;">
+        <select id="dropOffCar" class="input-field" name="dropOffCar">
           <option value=""></option>
           <option value="I will wait with my vehicle">I will wait with my vehicle</option>
           <option value="I will drop off my vehicle">I will drop off my vehicle</option>
@@ -568,7 +458,10 @@
           <input name="subject" type="text">
         </label>
 
-        <label class="text-label">Message:<textarea name="message" rows="7" required style="resize: vertical;"></textarea></label>
+        <label class="text-label">
+          Message:
+          <textarea id="contact-message-box" name="message" rows="7" required></textarea>
+        </label>
 
         <input type="hidden" name="challenge_response" value="">
 
@@ -582,7 +475,7 @@
 
 <section class="section faq-section" id="faq">
   <div class="container">
-    <div class="section-head reveal is-visible">
+    <div class="section-head">
       <p class="eyebrow">FAQ Section</p>
     </div>
 
@@ -760,7 +653,7 @@
     </div>
     <div class="footer-hours">
       <h3>Business Hours</h3>
-      <div style="display: grid; grid-template-columns: 100px 100px; row-gap: .45rem; margin-top: .45rem;">
+      <div class="business-hours">
         <span>Monday</span><span>8am-5pm</span>
         <span>Tuesday</span><span>8am-6pm</span>
         <span>Wednesday</span><span>8am-5pm</span>
@@ -791,100 +684,27 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© <span id="year">2026</span> JVK Auto Service &amp; Sales</span>
+    <span>© <span id="copyright-year">2026</span> JVK Auto Service &amp; Sales</span>
     <span>Website redesigned by <a class="granet-link" href="https://granet.tech" target="_blank" rel="noopener">GraNet IT Solutions</a></span>
   </div>
 </footer>
 
-<div class="contact-modal" data-contact-modal="" aria-hidden="true">
-  <div class="contact-modal-backdrop" data-contact-close></div>
-  <section class="contact-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title" tabindex="-1">
-    <img src="/assets/svg/close-button.svg" alt="x" class="contact-modal-close" aria-label="Close contact information" role="button" tabindex="0" data-contact-close>
-    <div class="contact-modal-content custom-scrollbar">
-      <p class="eyebrow">Contact JVK</p>
-      <h2 id="contact-modal-title">JVK Auto Service &amp; Sales</h2>
-      <p class="contact-modal-intro">6 Folsom Rd, Derry, NH 03038</p>
-      <div class="contact-modal-grid">
-        <a class="contact-pill" href="tel:+16034212678">
-          <span>Service &amp; Repair</span>
-          <strong>(603) 421-2678</strong>
-        </a>
-        <a class="contact-pill" href="tel:+16037979217">
-          <span>Vehicle Sales</span>
-          <strong>(603) 797-9217</strong>
-        </a>
-        <a class="contact-pill uhaul-pill" href="tel:+16034347403">
-          <span>U-Haul</span>
-          <strong>(603) 434-7403</strong>
-        </a>
-      </div>
-      <div class="contact-modal-actions">
-        <a class="btn" href="https://maps.app.goo.gl/dwxkVYmWBmCTRs2DA" target="_blank" rel="noopener">Open in Maps</a>
-        <a class="btn btn-ghost" href="mailto:jvkautoservice@gmail.com">Email Us</a>
-      </div>
-    </div>
-  </section>
-</div>
-
-<div class="seasonal-modal" data-seasonal-modal="" aria-hidden="true">
-  <div class="seasonal-modal-backdrop" data-seasonal-close></div>
-  <section class="summer-deals-section seasonal-modal-dialog" id="summer-deals" aria-label="Summer service specials" role="dialog" aria-modal="true" tabindex="-1">
-    <div class="seasonal-container">
-      <div class="summer-deal-card-container">
-        <img src="/assets/svg/close-button.svg" alt="x" class="seasonal-modal-close" aria-label="Close seasonal information" role="button" tabindex="0" data-seasonal-close>
-        <div class="summer-deal-card custom-scrollbar">
-          <div class="summer-deal-copy">
-            <!--
-            <h2>Promotional Offer:</h2>
-
-            <div class="summer-actions">
-              <a class="btn btn-small" href="#contact" data-seasonal-close>Book Service</a>
-              <a
-                class="btn btn-small btn-facebook"
-                style="background: #0866ff; display: flex; gap: 10px;"
-                href="https://m.me/61568771353611"
-                target="_blank"
-                rel="noopener"
-                aria-label="Message JVK Auto Service and Sales on Facebook Messenger"
-              >
-                <svg
-                  class="jvk-messenger-button__icon"
-                  viewBox="0 0 24 24"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <path
-                    fill="currentColor"
-                    d="M12 2C6.477 2 2 6.145 2 11.258c0 2.914 1.454 5.514 3.728 7.212V22l3.406-1.87c.91.251 1.872.386 2.866.386 5.523 0 10-4.145 10-9.258S17.523 2 12 2Zm.994 12.468-2.547-2.718-4.972 2.718 5.469-5.806 2.609 2.718 4.91-2.718-5.469 5.806Z"
-                  />
-                </svg>
-
-                <span class="jvk-messenger-button__text">
-                  Message JVK Auto
-                </span>
-              </a>
-              <div style="display: flex; gap: inherit;">
-                <a class="btn btn-small btn-ghost" href="tel:+16034212678">Call</a>
-                <a class="btn btn-small btn-ghost" href="mailto:jvkautoservice@gmail.com">Email</a>
-                <a class="btn btn-small btn-ghost" href="https://maps.app.goo.gl/dwxkVYmWBmCTRs2DA" target="_blank" rel="noopener">Maps</a>
-              </div>
-            </div>
-
-            <hr />
-             -->
-
+<div class="deal-modal" data-deal-modal aria-hidden="true">
+  <div class="deal-modal-backdrop" deal-modal-close></div>
+  <section class="deal-modal-dialog" aria-label="Selected deal" role="dialog" aria-modal="true" tabindex="-1">
+    <div class="deal-modal-container">
+      <div class="deal-modal-card-container">
+        <img src="/assets/svg/close-button.svg" alt="x" class="deal-modal-close" aria-label="Close deal dialog" role="button" tabindex="0" deal-modal-close>
+        <div class="deal-modal-card custom-scrollbar">
+          <div class="deal-modal-content">
             <h2 id="deal-modal-title"></h2>
 
             <div id="deal-modal-body"></div>
 
-            <a id="deal-modal-book-btn" class="btn btn-small" href="#contact" data-seasonal-close>Book Now</a>
+            <a id="deal-modal-book-btn" class="btn btn-small" href="#contact" deal-modal-close>Book Now</a>
 
-            <img
-              id="deal-modal-img"
-              style="border-radius: 5%;"
-              src=""
-              alt=""
-            />
+            <img id="deal-modal-img" src="" alt="" />
+          </div>
         </div>
       </div>
     </div>
@@ -938,7 +758,7 @@
   }
 </script>
 
-<script defer src="assets/js/year.js"></script>
+<script>document.getElementById('copyright-year').textContent = new Date().getFullYear();</script>
 
 </body>
 </html>

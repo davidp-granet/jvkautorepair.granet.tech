@@ -27,7 +27,7 @@
   border: 0;
   border-radius: 999px;
   background: #0866ff;
-  color: #ffffff;
+  color: #fff;
 
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
@@ -47,7 +47,7 @@
 
 .jvk-messenger-button:hover {
   background: #075ce5;
-  color: #ffffff;
+  color: #fff;
   transform: translateY(-2px);
   box-shadow:
     0 12px 28px rgba(0, 0, 0, 0.26),
@@ -59,7 +59,7 @@
 }
 
 .jvk-messenger-button:focus-visible {
-  outline: 3px solid #ffffff;
+  outline: 3px solid #fff;
   outline-offset: 3px;
   box-shadow:
     0 0 0 6px #0866ff,

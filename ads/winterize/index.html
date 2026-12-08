@@ -40,7 +40,6 @@
 </head>
 <body>
 
-<a class="skip-link" href="#main">Skip to content</a>
 <div class="main-backdrop"></div>
 <header class="site-header" data-header="">
   <nav class="nav" aria-label="Main navigation">
@@ -50,7 +49,7 @@
     </a>
     <div class="service-nav-links">
       <a class="btn-small nav-contact-button" href="/#contact">Contact Us</a>
-      <a class="btn btn-small btn-sales" href="https://www.jvkautos.com/cars-for-sale" target="_blank" rel="noopener">Browse Used Cars</a>
+      <a class="btn btn-small btn-used-cars" href="https://www.jvkautos.com/cars-for-sale" target="_blank" rel="noopener">Browse Used Cars</a>
       <a class="btn btn-small btn-uhaul" href="https://www.uhaul.com/Locations/Truck-Rentals-near-Derry-NH-03038/037572/" target="_blank" rel="noopener">U-Haul</a>
       <a class="btn btn-small" href="/?promo=WINTER&check=Winterization#contact">Book Service</a>
     </div>
@@ -67,7 +66,7 @@
       <a class="btn-small nav-contact-button" href="/#reviews">Reviews</a>
       <a class="btn-small nav-contact-button" href="/#faq">FAQ</a>
       <a class="btn-small nav-contact-button" href="/#contact">Contact Us</a>
-      <a class="btn btn-small btn-sales" href="https://www.jvkautos.com/cars-for-sale" target="_blank" rel="noopener">Browse Used Cars</a>
+      <a class="btn btn-small btn-used-cars" href="https://www.jvkautos.com/cars-for-sale" target="_blank" rel="noopener">Browse Used Cars</a>
       <a class="btn btn-small btn-uhaul" href="https://www.uhaul.com/Locations/Truck-Rentals-near-Derry-NH-03038/037572/" target="_blank" rel="noopener">U-Haul</a>
       <a class="btn btn-small" href="/?promo=WINTER&check=Winterization#contact">Book Service</a>
     </div>
@@ -127,7 +126,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© <span id="year">2026</span> JVK Auto Service &amp; Sales</span>
+    <span>© <span id="copyright-year">2026</span> JVK Auto Service &amp; Sales</span>
     <span>Website redesigned by <a class="granet-link" href="https://granet.tech" target="_blank" rel="noopener">GraNet IT Solutions</a></span>
   </div>
 </footer>
@@ -179,7 +178,7 @@
   }
 </script>
 
-<script defer src="assets/js/year.js"></script>
+<script>document.getElementById('copyright-year').textContent = new Date().getFullYear();</script>
 
 </body>
 </html>
