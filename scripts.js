@@ -160,8 +160,8 @@ removeExpiredElements();
 const daysOfTheWeek = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
 /**
- * @param {Date} date
- * @returns {string}
+ * @param {Date} date A date object
+ * @returns {string} The day of the week or an empty string if invalid
  */
 function getDayOfWeek(date) {
   const day = date.getDay();
@@ -243,6 +243,14 @@ function buildPayload() {
   };
 }
 
+/**
+ * @typedef {{
+ *    [k: string]: FormDataEntryValue;
+ * }} Field
+ *
+ * @param {Field} fields
+ * @returns {string}
+ */
 function buildMessage(fields) {
   const customerInfo = '\n' +
     'Contact form submission from ' + clean(fields.name) + '\n' +
