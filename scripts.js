@@ -177,21 +177,32 @@ const dropOffTime = document.getElementById('dropOffTime');
 /** @type {HTMLElement} */
 const putDayOfWeekInClassEl = document.getElementById('putDayOfWeekInClass');
 
-function dropOffDateChange(/** @type {Event} */ event) {
+
+/**
+ * When the drop off date is changed, this function handles updated the dropOffTime combobox.
+ *
+ * For days of the week that aren't Sunday or invalid, CSS handles which times should be shown.
+ *
+ * @param {Event} event
+ */
+function dropOffDateChange(event) {
 
   const dayOfWeek = getDayOfWeek(new Date(dropOffDate.value + ' 00:00:00'));
 
-  if (dayOfWeek === 'Sunday') {
+  if (dayOfWeek === 'Sunday') { // Disable if Sunday
     dropOffTime.disabled = true;
     dropOffTime.value = 'closed';
-  } else if (dayOfWeek === '') {
+  } else if (dayOfWeek === '') { // Disable if invalid
     dropOffTime.disabled = true;
     dropOffTime.value = '';
-  } else {
+  } else { // Enable and clear value
     dropOffTime.disabled = false;
     dropOffTime.value = '';
   }
 
+  // Setting the class of this element to the day of the week,
+  // lets certain css selectors know which options to show.
+  // @see style selectors that have #dropOffTime
   putDayOfWeekInClassEl.setAttribute('class', dayOfWeek);
 }
 
