@@ -438,7 +438,10 @@
           </div>
         </div>
 
-        <label class="text-label">Preferred drop off time:<input id="dropOffDate" name="dropOffDate" type="datetime-local"></label>
+        <label class="text-label">
+          Preferred drop off time:
+          <input id="dropOffDate" name="dropOffDate" type="datetime-local">
+        </label>
         <script>
           (() => {
             // Set the minimum drop off date to the current date
@@ -447,12 +450,14 @@
           })();
         </script>
 
-        <label class="text-label" for="dropOffCar">Will you be dropping off your vehicle?</label>
-        <select id="dropOffCar" class="input-field" name="dropOffCar">
-          <option value=""></option>
-          <option value="I will wait with my vehicle">I will wait with my vehicle</option>
-          <option value="I will drop off my vehicle">I will drop off my vehicle</option>
-        </select>
+        <label class="text-label">
+          Will you be dropping off your vehicle?
+          <select id="dropOffCar" class="input-field" name="dropOffCar">
+            <option value=""></option>
+            <option value="I will wait with my vehicle">I will wait with my vehicle</option>
+            <option value="I will drop off my vehicle">I will drop off my vehicle</option>
+          </select>
+        </label>
 
         <div class="form-row">
           <label class="text-label">Car color:<input type="text" name="car_color" placeholder="Blue"></label>
