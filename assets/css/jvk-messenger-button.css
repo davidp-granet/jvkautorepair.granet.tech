@@ -36,8 +36,8 @@
   text-decoration: none;
 
   box-shadow:
-    0 8px 24px rgba(0, 0, 0, 0.22),
-    0 2px 6px rgba(0, 0, 0, 0.16);
+    0 8px 24px rgba(0, 0, 0, .22),
+    0 2px 6px rgba(0, 0, 0, .16);
 
   transition:
     transform 160ms ease,
@@ -50,8 +50,8 @@
   color: #fff;
   transform: translateY(-2px);
   box-shadow:
-    0 12px 28px rgba(0, 0, 0, 0.26),
-    0 3px 8px rgba(0, 0, 0, 0.18);
+    0 12px 28px rgba(0, 0, 0, .26),
+    0 3px 8px rgba(0, 0, 0, .18);
 }
 
 .jvk-messenger-button:active {
@@ -63,7 +63,7 @@
   outline-offset: 3px;
   box-shadow:
     0 0 0 6px #0866ff,
-    0 8px 24px rgba(0, 0, 0, 0.22);
+    0 8px 24px rgba(0, 0, 0, .22);
 }
 
 .jvk-messenger-button__icon {
