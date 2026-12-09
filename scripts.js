@@ -168,6 +168,32 @@ function getDayOfWeek(date) {
   return isNaN(day) ? '' : daysOfTheWeek[day];
 }
 
+function dropOffDateChange(/** @type {Event} */ event) {
+  /** @type {HTMLInputElement} */
+  const dropOffDate = document.getElementById('dropOffDate');
+
+  /** @type {HTMLSelectElement} */
+  const dropOffTime = document.getElementById('dropOffTime');
+
+  /** @type {HTMLElement} */
+  const putDayOfWeekInClassEl = document.getElementById('putDayOfWeekInClass');
+
+  const dayOfWeek = getDayOfWeek(new Date(dropOffDate.value + ' 00:00:00'));
+
+  if (dayOfWeek === 'Sunday') {
+    dropOffTime.disabled = true;
+    dropOffTime.value = 'closed';
+  } else if (dayOfWeek === '') {
+    dropOffTime.disabled = true;
+    dropOffTime.value = '';
+  } else {
+    dropOffTime.disabled = false;
+    dropOffTime.value = '';
+  }
+
+  putDayOfWeekInClassEl.setAttribute('class', dayOfWeek);
+}
+
 // Running this on initialization disables the dropOffTime field because the date is empty
 dropOffDateChange();
 

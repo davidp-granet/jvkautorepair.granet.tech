@@ -450,32 +450,6 @@
             dropOffDate.setAttribute('min', new Date().toISOString().slice(0, 10));
             dropOffDate.value = ''; // Prevent a value from being there on refresh
           })();
-
-          function dropOffDateChange(/** @type {Event} */ event) {
-            /** @type {HTMLInputElement} */
-            const dropOffDate = document.getElementById('dropOffDate');
-
-            /** @type {HTMLSelectElement} */
-            const dropOffTime = document.getElementById('dropOffTime');
-
-            /** @type {HTMLElement} */
-            const putDayOfWeekInClassEl = document.getElementById('putDayOfWeekInClass');
-
-            const dayOfWeek = getDayOfWeek(new Date(dropOffDate.value + ' 00:00:00'));
-
-            if (dayOfWeek === 'Sunday') {
-              dropOffTime.disabled = true;
-              dropOffTime.value = 'closed';
-            } else if (dayOfWeek === '') {
-              dropOffTime.disabled = true;
-              dropOffTime.value = '';
-            } else {
-              dropOffTime.disabled = false;
-              dropOffTime.value = '';
-            }
-
-            putDayOfWeekInClassEl.setAttribute('class', dayOfWeek);
-          }
         </script>
 
         <label class="text-label">
