@@ -200,6 +200,7 @@ function buildPayload() {
 
 function buildMessage(fields) {
   const customerInfo = '\n' +
+    'Contact form submission from ' + clean(fields.name) + '\n' +
     'Name: ' + clean(fields.name) + '\n' +
     'Email: ' + clean(fields.email) + '\n' +
     'Phone: ' + clean(fields.phone) + '\n';
