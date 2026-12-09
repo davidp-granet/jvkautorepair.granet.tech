@@ -168,15 +168,16 @@ function getDayOfWeek(date) {
   return isNaN(day) ? '' : daysOfTheWeek[day];
 }
 
+/** @type {HTMLInputElement} */
+const dropOffDate = document.getElementById('dropOffDate');
+
+/** @type {HTMLSelectElement} */
+const dropOffTime = document.getElementById('dropOffTime');
+
+/** @type {HTMLElement} */
+const putDayOfWeekInClassEl = document.getElementById('putDayOfWeekInClass');
+
 function dropOffDateChange(/** @type {Event} */ event) {
-  /** @type {HTMLInputElement} */
-  const dropOffDate = document.getElementById('dropOffDate');
-
-  /** @type {HTMLSelectElement} */
-  const dropOffTime = document.getElementById('dropOffTime');
-
-  /** @type {HTMLElement} */
-  const putDayOfWeekInClassEl = document.getElementById('putDayOfWeekInClass');
 
   const dayOfWeek = getDayOfWeek(new Date(dropOffDate.value + ' 00:00:00'));
 
