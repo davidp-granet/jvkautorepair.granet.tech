@@ -216,11 +216,11 @@ function buildMessage(fields) {
     checkedItems = 'Services:\n' + checkedItems;
   }
 
-  let dropOffTime = '';
-  if (clean(fields.dropOffTime !== '')) {
-    dropOffTime = 'Preferred drop off time:\n' + clean(new Date(fields.dropOffTime).toLocaleString()) + '\n';
+  let dropOffDate = '';
+  if (clean(fields.dropOffDate !== '')) {
+    dropOffDate = 'Preferred drop off time:\n' + clean(new Date(fields.dropOffDate).toLocaleString()) + '\n';
   } else {
-    dropOffTime = 'Preferred drop off time not specified.\n'
+    dropOffDate = 'Preferred drop off time not specified.\n'
   }
 
   let dropOffCar = '';
@@ -250,7 +250,7 @@ function buildMessage(fields) {
   return '```' +
     customerInfo +
     checkedItems +
-    dropOffTime +
+    dropOffDate +
     dropOffCar +
     vehicleInfo +
     message +
