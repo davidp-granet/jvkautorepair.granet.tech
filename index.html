@@ -448,6 +448,7 @@
             /** @type {HTMLInputElement} */
             const dropOffDate = document.getElementById('dropOffDate');
             dropOffDate.setAttribute('min', new Date().toISOString().slice(0, 10));
+            dropOffDate.value = ''; // Prevent a value from being there on refresh
           })();
 
           function dropOffDateChange(/** @type {Event} */ event) {
@@ -465,6 +466,9 @@
             if (dayOfWeek === 'Sunday') {
               dropOffTime.disabled = true;
               dropOffTime.value = 'closed';
+            } else if (dayOfWeek === '') {
+              dropOffTime.disabled = true;
+              dropOffTime.value = '';
             } else {
               dropOffTime.disabled = false;
               dropOffTime.value = '';

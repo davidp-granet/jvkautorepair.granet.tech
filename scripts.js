@@ -168,8 +168,10 @@ function getDayOfWeek(date) {
   return isNaN(day) ? '' : daysOfTheWeek[day];
 }
 
-// Sometimes the browser may have a date already populated
+// Running this on initialization disables the dropOffTime field because the date is empty
 dropOffDateChange();
+
+// End of Drop off date and time code
 
 // Contact form
 
