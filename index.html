@@ -447,7 +447,7 @@
             // Set the minimum drop off date to the current date
             /** @type {HTMLInputElement} */
             const dropOffDate = document.getElementById('dropOffDate');
-            dropOffDate.setAttribute('min', new Date().toISOString().slice(0, 10) + 'T00:00');
+            dropOffDate.setAttribute('min', new Date().toISOString().slice(0, 10));
           })();
 
           function dropOffDateChange(/** @type {Event} */ event) {
