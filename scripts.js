@@ -189,12 +189,12 @@ function dropOffDateChange(event) {
 
   const dayOfWeek = getDayOfWeek(new Date(dropOffDate.value + ' 00:00:00'));
 
-  if (dayOfWeek === 'Sunday') { // Disable if Sunday
-    dropOffTime.disabled = true;
-    dropOffTime.value = 'closed';
-  } else if (dayOfWeek === '') { // Disable if invalid
+  if (dayOfWeek === '') { // Disable if invalid
     dropOffTime.disabled = true;
     dropOffTime.value = '';
+  } else if (dayOfWeek === 'Sunday') { // Disable if Sunday
+    dropOffTime.disabled = true;
+    dropOffTime.value = 'closed';
   } else { // Enable and clear value
     dropOffTime.disabled = false;
     dropOffTime.value = '';
