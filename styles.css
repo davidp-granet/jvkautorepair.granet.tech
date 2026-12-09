@@ -58,6 +58,14 @@ select {
   font: inherit;
 }
 
+select {
+  cursor: pointer;
+}
+
+select[disabled] {
+  cursor: not-allowed;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -347,9 +355,23 @@ h1 {
   gap: 16px;
 }
 
-#dropOffTime,
-#dropOffCar {
+select,
+#dropOffDate {
   background-color: #fff;
+}
+
+#dropOffTime option:not(.blank-option) {
+  display: none;
+}
+
+#dropOffTime option:not(.closed, .open-later):has(~ .Monday),
+#dropOffTime option:not(.closed, .open-later):has(~ .Wednesday),
+#dropOffTime option:not(.closed, .open-later):has(~ .Friday),
+#dropOffTime option:not(.closed):has(~ .Tuesday),
+#dropOffTime option:not(.closed):has(~ .Thursday),
+#dropOffTime option.morning:has(~ .Saturday)
+{
+  display: initial;
 }
 
 #contact-message-box {

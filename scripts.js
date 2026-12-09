@@ -155,6 +155,51 @@ function removeExpiredElements() {
 
 removeExpiredElements();
 
+// Drop off date and time
+
+const daysOfTheWeek = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
+/**
+ * @param {Date} date A date object
+ * @returns {string} The day of the week or an empty string if invalid
+ */
+function getDayOfWeek(date) {
+  const day = date.getDay();
+  return isNaN(day) ? '' : daysOfTheWeek[day];
+}
+
+/** @type {HTMLInputElement} */
+const dropOffDate = document.getElementById('dropOffDate');
+
+/** @type {HTMLSelectElement} */
+const dropOffTime = document.getElementById('dropOffTime');
+
+/** @type {HTMLElement} */
+const putDayOfWeekInClassEl = document.getElementById('putDayOfWeekInClass');
+
+function dropOffDateChange(/** @type {Event} */ event) {
+
+  const dayOfWeek = getDayOfWeek(new Date(dropOffDate.value + ' 00:00:00'));
+
+  if (dayOfWeek === 'Sunday') {
+    dropOffTime.disabled = true;
+    dropOffTime.value = 'closed';
+  } else if (dayOfWeek === '') {
+    dropOffTime.disabled = true;
+    dropOffTime.value = '';
+  } else {
+    dropOffTime.disabled = false;
+    dropOffTime.value = '';
+  }
+
+  putDayOfWeekInClassEl.setAttribute('class', dayOfWeek);
+}
+
+// Running this on initialization disables the dropOffTime field because the date is empty
+dropOffDateChange();
+
+// End of Drop off date and time code
+
 // Contact form
 
 const ENDPOINT =
@@ -198,6 +243,14 @@ function buildPayload() {
   };
 }
 
+/**
+ * @typedef {{
+ *    [k: string]: FormDataEntryValue;
+ * }} Field
+ *
+ * @param {Field} fields
+ * @returns {string}
+ */
 function buildMessage(fields) {
   const customerInfo = '\n' +
     'Contact form submission from ' + clean(fields.name) + '\n' +
@@ -217,10 +270,25 @@ function buildMessage(fields) {
   }
 
   let dropOffTime = '';
-  if (clean(fields.dropOffTime !== '')) {
-    dropOffTime = 'Preferred drop off time:\n' + clean(new Date(fields.dropOffTime).toLocaleString()) + '\n';
+  if (fields.dropOffTime) {
+    dropOffTime =  ', ' + fields.dropOffTime;
+  }
+
+  let dropOffDate = '';
+  if (clean(fields.dropOffDate !== '')) {
+    const dropOffDateObj = new Date(fields.dropOffDate + ' 00:00:00');
+
+    let dropOffDayOfWeek = getDayOfWeek(dropOffDateObj);
+    if (dropOffDayOfWeek !== '') {
+      dropOffDayOfWeek = dropOffDayOfWeek + ', ';
+    }
+
+    dropOffDate = 'Preferred drop off time:\n' +
+      dropOffDayOfWeek +
+      clean(dropOffDateObj.toLocaleDateString()) +
+      dropOffTime + '\n';
   } else {
-    dropOffTime = 'Preferred drop off time not specified.\n'
+    dropOffDate = 'Preferred drop off time not specified.\n'
   }
 
   let dropOffCar = '';
@@ -250,7 +318,7 @@ function buildMessage(fields) {
   return '```' +
     customerInfo +
     checkedItems +
-    dropOffTime +
+    dropOffDate +
     dropOffCar +
     vehicleInfo +
     message +
