@@ -39,7 +39,7 @@ deals = {
     }
   },
   'free-safety-check': {
-    'deal-modal-title': 'Free safety check',
+    'deal-modal-title': 'Free Safety Check',
     'deal-modal-body': `
       <p>
         Holiday visits and winter errands can mean more time behind the wheel.
