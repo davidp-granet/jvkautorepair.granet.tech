@@ -439,16 +439,66 @@
         </div>
 
         <label class="text-label">
-          Preferred drop off time:
-          <input id="dropOffDate" name="dropOffDate" type="datetime-local">
+          Preferred drop off date:
+          <input id="dropOffDate" name="dropOffDate" type="date" onchange="dropOffDateChange(event)">
         </label>
         <script>
           (() => {
             // Set the minimum drop off date to the current date
+            /** @type {HTMLInputElement} */
             const dropOffDate = document.getElementById('dropOffDate');
             dropOffDate.setAttribute('min', new Date().toISOString().slice(0, 10) + 'T00:00');
           })();
+
+          function dropOffDateChange(/** @type {Event} */ event) {
+            /** @type {HTMLInputElement} */
+            const dropOffDate = document.getElementById('dropOffDate');
+
+            /** @type {HTMLSelectElement} */
+            const dropOffTime = document.getElementById('dropOffTime');
+
+            /** @type {HTMLElement} */
+            const putDayOfWeekInClassEl = document.getElementById('putDayOfWeekInClass');
+
+            const dayOfWeek = getDayOfWeek(new Date(dropOffDate.value + ' 00:00:00'));
+
+            if (dayOfWeek === 'Sunday') {
+              dropOffTime.disabled = true;
+              dropOffTime.value = 'closed';
+            } else {
+              dropOffTime.disabled = false;
+              dropOffTime.value = '';
+            }
+
+            putDayOfWeekInClassEl.setAttribute('class', dayOfWeek);
+          }
         </script>
+
+        <label class="text-label">
+          Preferred drop off time:
+          <select id="dropOffTime" class="input-field" name="dropOffTime">
+            <option value="" class="blank-option"></option>
+            <option class="morning">8:00 am</option>
+            <option class="morning">8:30 am</option>
+            <option class="morning">9:00 am</option>
+            <option class="morning">9:30 am</option>
+            <option class="morning">10:00 am</option>
+            <option class="morning">10:30 am</option>
+            <option>11:00 am</option>
+            <option>11:30 am</option>
+            <option>12:00 pm</option>
+            <option>12:30 pm</option>
+            <option>1:00 pm</option>
+            <option>1:30 pm</option>
+            <option>2:00 pm</option>
+            <option>2:30 pm</option>
+            <option>3:00 pm</option>
+            <option class="open-later">3:30 pm</option>
+            <option class="open-later">4:00 pm</option>
+            <option value="closed" class="closed">Closed on Sunday</option>
+            <option id="putDayOfWeekInClass" hidden class=""></option>
+          </select>
+        </label>
 
         <label class="text-label">
           Will you be dropping off your vehicle?

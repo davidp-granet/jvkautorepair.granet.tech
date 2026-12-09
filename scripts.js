@@ -155,6 +155,22 @@ function removeExpiredElements() {
 
 removeExpiredElements();
 
+// Drop off date and time
+
+const daysOfTheWeek = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
+/**
+ * @param {Date} date
+ * @returns {string}
+ */
+function getDayOfWeek(date) {
+  const day = date.getDay();
+  return isNaN(day) ? '' : daysOfTheWeek[day];
+}
+
+// Sometimes the browser may have a date already populated
+dropOffDateChange();
+
 // Contact form
 
 const ENDPOINT =
@@ -216,9 +232,24 @@ function buildMessage(fields) {
     checkedItems = 'Services:\n' + checkedItems;
   }
 
+  let dropOffTime = '';
+  if (fields.dropOffTime) {
+    dropOffTime =  ', ' + fields.dropOffTime;
+  }
+
   let dropOffDate = '';
   if (clean(fields.dropOffDate !== '')) {
-    dropOffDate = 'Preferred drop off time:\n' + clean(new Date(fields.dropOffDate).toLocaleString()) + '\n';
+    const dropOffDateObj = new Date(fields.dropOffDate + ' 00:00:00');
+
+    let dropOffDayOfWeek = getDayOfWeek(dropOffDateObj);
+    if (dropOffDayOfWeek !== '') {
+      dropOffDayOfWeek = dropOffDayOfWeek + ', ';
+    }
+
+    dropOffDate = 'Preferred drop off time:\n' +
+      dropOffDayOfWeek +
+      clean(dropOffDateObj.toLocaleDateString()) +
+      dropOffTime + '\n';
   } else {
     dropOffDate = 'Preferred drop off time not specified.\n'
   }
