@@ -73,20 +73,18 @@ deals = {
   '10-off-oil-change': {
     'deal-modal-title': '$10 off conventional oil change',
     'deal-modal-body': `
-      <p>
-        <p>🎄 Start your Christmas checklist with car care.</p>
-        <p>Between shopping, visits and everyday driving, remember your next oil change.</p>
+      <p>🎄 Start your Christmas checklist with car care.</p>
+      <p>Between shopping, visits and everyday driving, remember your next oil change.</p>
 
-        <p>Save $10 on a conventional oil change.<br>
-        Plus a FREE safety check.</p>
+      <p>Save $10 on a conventional oil change.<br>
+      Plus a FREE safety check.</p>
 
-        <p>Offer valid: DEC 1-7, 2026.</p>
+      <p>Offer valid: DEC 1-7, 2026.</p>
 
-        <p>📞 Call ${dealElements.phone} to book with JVK Auto Service & Sales.</p>
+      <p>📞 Call ${dealElements.phone} to book with JVK Auto Service & Sales.</p>
 
-        <p>MUST MENTION THIS AD TO RECEIVE DISCOUNT.<br>
-        One discount per vehicle. Cannot be combined. Visual checks only; diagnostic testing extra.</p>
-      </p>
+      <p>MUST MENTION THIS AD TO RECEIVE DISCOUNT.<br>
+      One discount per vehicle. Cannot be combined. Visual checks only; diagnostic testing extra.</p>
     `,
     'deal-modal-image-src': 'assets/specials/2026/winter/929075631_122194543022625711_2741174601700098153_n-q75.webp',
     'deal-modal-image-alt': '$10 off conventional oil change',
