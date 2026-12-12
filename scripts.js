@@ -64,8 +64,8 @@ function closeDealModal() {
   }
 }
 
-dealModalOpeners.forEach((opener) => {
-  opener.addEventListener('click', (event) => {
+dealModalOpeners.forEach(openerEl => {
+  openerEl.addEventListener('click', event => {
     event.preventDefault();
 
     if (links && links.classList.contains('is-open')) {

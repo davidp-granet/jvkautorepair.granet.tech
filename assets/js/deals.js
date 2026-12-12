@@ -48,7 +48,7 @@ deals = {
       </p>
     `,
     'deal-modal-image-src': 'assets/specials/2026/winter/free-safety-check-christmas-q75.webp',
-    'deal-modal-image-alt': 'Schedule a free safety check at JVK Auto Service & Sales.',
+    'deal-modal-image-alt': 'Schedule a free safety check at JVK Auto Service & Sales.'
   },
   '20-off-syn-oil-change': {
     'deal-modal-title': '$20 off a full synthetic oil change',
