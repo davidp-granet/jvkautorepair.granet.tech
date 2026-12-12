@@ -45,7 +45,6 @@ function openDealModal() {
   dealModalLastFocus = document.activeElement;
   dealModal.classList.add('is-open');
   dealModal.setAttribute('aria-hidden', 'false');
-  document.body.classList.add('modal-open');
   const dialog = dealModal.querySelector('.deal-modal-dialog');
   if (dialog) dialog.focus();
 }
@@ -57,7 +56,6 @@ function closeDealModal() {
   if (!dealModal) return;
   dealModal.classList.remove('is-open');
   dealModal.setAttribute('aria-hidden', 'true');
-  document.body.classList.remove('modal-open');
 
   if (dealModalLastFocus && typeof dealModalLastFocus.focus === 'function') {
     dealModalLastFocus.focus();

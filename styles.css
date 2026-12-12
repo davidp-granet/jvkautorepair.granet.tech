@@ -30,6 +30,7 @@ body {
   color: var(--text-color);
   background: var(--bg);
   line-height: 1.6;
+  overflow: hidden;
 }
 
 a {
@@ -804,10 +805,6 @@ select,
 .deal-modal-close:hover,
 .deal-modal-close:focus-visible {
   transform: scale(1.05);
-}
-
-body.modal-open {
-  overflow: hidden;
 }
 
 #deal-modal-body a {
