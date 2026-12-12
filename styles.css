@@ -30,7 +30,6 @@ body {
   color: var(--text-color);
   background: var(--bg);
   line-height: 1.6;
-  overflow: hidden;
 }
 
 a {
