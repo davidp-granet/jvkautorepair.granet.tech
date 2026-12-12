@@ -5,6 +5,7 @@
   --red-2: #e11d2f;
   --gold: #f7c45f;
   --uhaul-orange: #ff7a00;
+  --facebook-blue: #0866ff;
   --radius: 26px;
   --max: 1180px;
   --font: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif, "Noto Color Emoji";
@@ -532,21 +533,13 @@ select,
   padding-top: .5rem;
 }
 
-.jvk-deal-button {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: fit-content;
-  text-align: center;
-
-  margin: 2rem auto 0;
-  min-height: 52px;
-  padding: 0 20px;
-
+.facebook-button {
   border: 0;
   border-radius: 999px;
-  background: #0866ff;
+  background: var(--facebook-blue);
   color: #fff;
+  min-height: 52px;
+  padding: 0 20px;
 
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
@@ -564,24 +557,32 @@ select,
     background-color 160ms ease;
 }
 
-.jvk-deal-button:hover {
-  background: #075ce5;
-  color: #fff;
+.jvk-facebook-deal-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  text-align: center;
+  margin: 2rem auto 0;
+}
+
+.facebook-button:hover {
+  --facebook-blue: #075ce5;
   transform: translateY(-2px);
   box-shadow:
     0 12px 28px rgba(0, 0, 0, .26),
     0 3px 8px rgba(0, 0, 0, .18);
 }
 
-.jvk-deal-button:active {
+.facebook-button:active {
   transform: translateY(0);
 }
 
-.jvk-deal-button:focus-visible {
+.facebook-button:focus-visible {
   outline: 3px solid #fff;
   outline-offset: 3px;
   box-shadow:
-    0 0 0 6px #0866ff,
+    0 0 0 6px var(--facebook-blue),
     0 8px 24px rgba(0, 0, 0, .22);
 }
 
