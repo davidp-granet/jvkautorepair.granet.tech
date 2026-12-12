@@ -1109,12 +1109,12 @@ body.modal-open {
 }
 
 .custom-scrollbar::-webkit-scrollbar {
-	width: 2px;
-	background-color: transparent;
+  width: 2px;
+  background-color: transparent;
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb {
-	background-color: var(--custom-scrollbar-color);
+  background-color: var(--custom-scrollbar-color);
   border-radius: 2px;
 }
 
