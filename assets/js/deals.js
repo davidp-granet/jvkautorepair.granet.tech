@@ -1,6 +1,3 @@
-// Deal that is currently being shown in the opened modal
-currentDeal = null;
-
 /*
 Reusable elements
 <p><a href="#contact" onclick="closeDealModal()">Contact</a> JVK Auto Service and Sales to book.</p>

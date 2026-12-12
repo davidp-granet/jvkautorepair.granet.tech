@@ -73,7 +73,9 @@ dealModalOpeners.forEach((opener) => {
       if (toggle) toggle.setAttribute('aria-expanded', 'false');
     }
 
-    if (currentDeal !== null) {
+    const currentDeal = deals[openerEl.getAttribute('deal-modal-open')];
+
+    if (currentDeal) {
       document.getElementById('deal-modal-title').textContent = currentDeal['deal-modal-title'];
       document.getElementById('deal-modal-body').innerHTML = currentDeal['deal-modal-body'];
       const dealImg = document.getElementById('deal-modal-img');
