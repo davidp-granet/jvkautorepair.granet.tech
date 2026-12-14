@@ -12,6 +12,29 @@ const dealElements = {
 }
 
 deals = {
+  'christmas-brake-special': {
+    'deal-modal-title': 'Save $25 on brake service per axle. Plus a FREE safety check.',
+    'deal-modal-body': `
+      <p>🎄 Holiday plans ahead? Remember your brakes.</p>
+      <p>If brake service is due, make it part of your December preparations.</p>
+      <p>
+        Save $25 on brake service per axle.<br>
+        Plus a FREE safety check.
+      </p>
+      <p>Offer valid: DEC 15-21, 2026.</p>
+      <p>📞 Call ${dealElements.phone} to book with JVK Auto Service & Sales.</p>
+      <p>
+        MUST MENTION THIS AD TO RECEIVE DISCOUNT.<br>
+        One discount per vehicle. Cannot be combined.<br>
+        Visual checks only; diagnostic testing extra.
+      </p>
+    `,
+    'deal-modal-image-src': 'assets/specials/2026/winter/christmas-special-brakes-q75.webp',
+    'deal-modal-image-alt': 'Save $25 on brake service per axle. Plus a FREE safety check.',
+    'bookFunc': () => {
+      document.getElementById('Brake_service').checked = true;
+    }
+  },
   'christmas-battery-special': {
     'deal-modal-title': 'Save $25 on service of $200 or more. Plus a FREE battery test.',
     'deal-modal-body': `
