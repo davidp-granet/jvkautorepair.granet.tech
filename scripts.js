@@ -234,12 +234,37 @@ function setSubmitting(isSubmitting) {
     : "Send request";
 }
 
+/**
+ * Trims a passed in string, converts into a string if it isn't one already.
+ *
+ * @param {*} value
+ * @returns {string} Returns a trimmed string
+ */
 function clean(value) {
   return String(value || "").trim();
 }
 
+/**
+ * Cleans the value and if it's not empty, appends a space to the end.
+ *
+ * @param {*} value
+ * @returns {string} Returns a string with a space appended if it's not empty
+ */
+function append(value) {
+  const cleanedValue = clean(value);
+  if (cleanedValue === '') {
+    return '';
+  } else {
+    return cleanedValue + ' ';
+  }
+}
+
+function getFormFields() {
+  return Object.fromEntries(new FormData(form))
+}
+
 function buildPayload() {
-  const fields = Object.fromEntries(new FormData(form));
+  const fields = getFormFields();
 
   return {
     // A unique ID lets the server distinguish one submission from another.
@@ -288,43 +313,41 @@ function buildMessage(fields) {
   }
 
   let dropOffDate = '';
-  if (clean(fields.dropOffDate !== '')) {
+  if (clean(fields.dropOffDate)) { // Clean this field just in case, never know how other browsers implement this.
     const dropOffDateObj = new Date(fields.dropOffDate + ' 00:00:00');
 
     let dropOffDayOfWeek = getDayOfWeek(dropOffDateObj);
-    if (dropOffDayOfWeek !== '') {
+    if (dropOffDayOfWeek) {
       dropOffDayOfWeek = dropOffDayOfWeek + ', ';
     }
 
     dropOffDate = 'Preferred drop off time:\n' +
       dropOffDayOfWeek +
-      clean(dropOffDateObj.toLocaleDateString()) +
+      dropOffDateObj.toLocaleDateString() +
       dropOffTime + '\n';
   } else {
     dropOffDate = 'Preferred drop off time not specified.\n'
   }
 
   let dropOffCar = '';
-  if (fields.dropOffCar !== '') {
+  if (fields.dropOffCar) {
     dropOffCar = '[x] ' + fields.dropOffCar + '\n';
   }
 
-  let vehicleInfo = '';
-
-  const vehicleBuildInfo = clean(
-    clean(fields.car_color) + ' ' +
-    clean(fields.car_year) + ' ' +
-    clean(fields.car_make_and_model)
+  let vehicleInfo = clean(
+    append(fields.car_color) +
+    append(fields.car_year) +
+    append(fields.car_make_and_model)
   );
 
-  if (vehicleBuildInfo) {
-    vehicleInfo = 'Vehicle: ' + vehicleBuildInfo + '\n';
+  if (vehicleInfo) {
+    vehicleInfo = 'Vehicle: ' + vehicleInfo + '\n';
   }
 
   const message = 'Message:\n' + clean(fields.message) + '\n';
 
   let promoCode = '';
-  if (clean(fields.subject) !== '') {
+  if (clean(fields.subject)) {
     promoCode = 'Promo Code: ' + clean(fields.subject) + '\n';
   }
 
