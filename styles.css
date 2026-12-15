@@ -464,30 +464,30 @@ select,
   display: block;
 }
 
-.link-hub-section {
+.deal-section {
   padding: 3rem 0 4.5rem;
   background: linear-gradient(180deg, #fff 0%, #f4f6fb 100%);
 }
 
-.link-hub-head {
+.deal-section-head {
   max-width: 960px;
   margin: 0 auto 2.5rem;
   text-align: center;
 }
 
-.link-hub-head h1 {
+.deal-section-head h1 {
   margin-inline: auto;
   font-size: clamp(2.4rem, 5.5vw, 5.8rem);
 }
 
-.link-hub-head p {
+.deal-section-head p {
   color: var(--muted);
   font-size: clamp(1.05rem, 2vw, 1.25rem);
   margin: 1rem auto 0;
   max-width: 740px;
 }
 
-.link-hub-grid {
+.deal-section-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 30px;
@@ -599,7 +599,7 @@ select,
   margin-top: auto;
 }
 
-.link-hub-head p,
+.deal-section-head p,
 .section-head p {
   color: var(--muted);
 }
@@ -997,7 +997,7 @@ body.modal-open {
 }
 
 @media (max-width: 1150px) {
-  .link-hub-grid,
+  .deal-section-grid,
   .services-list-grid,
   .reviews-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1050,7 +1050,7 @@ body.modal-open {
     width: min(var(--max), calc(100% - 28px));
   }
 
-  .link-hub-grid,
+  .deal-section-grid,
   .services-list-grid,
   .service-grid,
   .reviews-grid {
@@ -1061,7 +1061,7 @@ body.modal-open {
     justify-content: flex-start;
   }
 
-  .link-hub-section {
+  .deal-section {
     padding: 2rem 0 3rem;
   }
 
