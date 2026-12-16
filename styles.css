@@ -316,6 +316,7 @@ h1 {
   min-height: 17px;
   margin-right: 10px;
   vertical-align: middle;
+  cursor: pointer;
 }
 
 .contact-buttons {
