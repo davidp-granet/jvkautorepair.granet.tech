@@ -9,7 +9,7 @@
   greeting.className = 'christmas-greeting';
 
   const message = document.createElement('p');
-  message.textContent = 'Merry Christmas from all of us at JVK Auto!';
+  message.innerHTML = 'Merry Christmas from all of us at <span style="white-space: nowrap">JVK Auto</span>!';
   greeting.append(message);
 
   const toggle = document.createElement('button');
