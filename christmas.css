@@ -130,6 +130,7 @@ body {
   background: var(--christmas-pine);
   border-block: 1px solid var(--christmas-gold);
   text-align: center;
+  overflow: hidden;
 }
 
 .christmas-greeting::before,
