@@ -289,9 +289,10 @@ body {
 }
 
 .site-footer .footer-brand {
-  padding: .5rem;
-  background: #fffefa;
-  border-radius: 12px;
+  padding: 5px;
+  background-color: #fffefa;
+  background: repeating-linear-gradient(135deg, var(--christmas-cranberry) 0 12px, var(--christmas-cream) 12px 21px);
+  border-radius: 24px;
 }
 
 .site-footer h3 {
