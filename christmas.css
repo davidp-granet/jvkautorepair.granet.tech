@@ -61,9 +61,17 @@ body {
   color: var(--christmas-deep-pine);
 }
 
+.btn-uhaul,
 .btn-used-cars {
+  color: var(--christmas-cream) !important;
   --btn-bg-glow-color: var(--christmas-evergreen);
   background: linear-gradient(135deg, #184b36, #22694b);
+}
+
+.nav-links .btn,
+.nav-links .btn:hover,
+.service-nav-links .btn,
+.nav-links .btn:hover {
   box-shadow: inset 0 0 0 1px #e9be7088;
 }
 
@@ -255,7 +263,7 @@ body {
 .contact-form button[type="submit"]:hover {
   color: #fff;
   border-color: var(--christmas-pine);
-  background: linear-gradient(135deg, var(--christmas-pine), #22694b);
+  background: linear-gradient(135deg, #184b36, #22694b);
 }
 
 .faq-section details[open] {
