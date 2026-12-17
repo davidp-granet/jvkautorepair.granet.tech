@@ -182,13 +182,13 @@ body {
 .deal-section-head h1,
 .section-head h2 {
   color: var(--christmas-pine);
+  width: fit-content;
 }
 
-.deal-section-head::after,
+.deal-section-head h1::after,
 .section-head h2::after {
   content: "";
   display: block;
-  width: 104px;
   height: 5px;
   margin-top: .7rem;
   border-radius: 999px;
