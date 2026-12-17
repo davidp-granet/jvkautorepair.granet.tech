@@ -12,13 +12,6 @@
   message.innerHTML = 'Merry Christmas from all of us at <span style="white-space: nowrap">JVK Auto</span>!';
   greeting.append(message);
 
-  // const toggle = document.createElement('button');
-  // toggle.type = 'button';
-  // // toggle.className = 'christmas-snow-toggle';
-  // toggle.textContent = 'Falling snow';
-  // toggle.setAttribute('aria-pressed', 'false');
-  // greeting.append(toggle);
-
   const snow = document.createElement('div');
   snow.className = 'christmas-snow';
   snow.setAttribute('aria-hidden', 'true');
@@ -58,8 +51,6 @@
 
   function render() {
     const active = enabled && !reducedMotion.matches;
-    // toggle.hidden = reducedMotion.matches;
-    // toggle.setAttribute('aria-pressed', String(active));
     snow.hidden = !active;
     if (active) {
       populateSnow();
@@ -75,11 +66,6 @@
   } else {
     window.addEventListener('resize', setDistance, { passive: true });
   }
-
-  // toggle.addEventListener('click', () => {
-  //   enabled = !enabled;
-  //   render();
-  // });
 
   function watchMedia(query, callback) {
     if (query.addEventListener) query.addEventListener('change', callback);

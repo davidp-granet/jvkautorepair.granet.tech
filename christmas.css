@@ -165,25 +165,6 @@ body {
   letter-spacing: .015em;
 }
 
-.christmas-snow-toggle {
-  display: inline-block;
-  border: 1px solid var(--christmas-gold);
-  border-radius: 999px;
-  padding: .25rem .75rem;
-  color: var(--christmas-cream);
-  font-size: .85rem;
-  font-weight: 650;
-}
-
-.christmas-snow-toggle[aria-pressed="true"] {
-  background: #fffaf0;
-  color: var(--christmas-deep-pine);
-}
-
-.christmas-snow-toggle[hidden] {
-  display: none;
-}
-
 /* Snow is clipped to the hero, behind the greeting, and never captures input. */
 .christmas-snow {
   position: absolute;
@@ -366,8 +347,7 @@ summary:focus-visible {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .christmas-snow,
-  .christmas-snow-toggle {
+  .christmas-snow {
     display: none;
   }
 
