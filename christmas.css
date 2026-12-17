@@ -107,8 +107,7 @@ body {
 /* Frosted backdrop and evergreen ribbon. Existing banner art remains intact. */
 .marquee-image-hero {
   position: relative;
-  background:
-    radial-gradient(ellipse at 50% 0%, #fff 5%, #e6f1e9 78%);
+  background: radial-gradient(ellipse at 50% 0%, #fff 5%, #e6f1e9 78%);
 }
 
 .marquee-image-link > a {
